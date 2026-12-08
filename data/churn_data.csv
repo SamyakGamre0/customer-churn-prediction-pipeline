@@ -1,0 +1,1501 @@
+customerID,tenure,MonthlyCharges,TotalCharges,Contract,PaymentMethod,InternetService,TechSupport,Churn
+1803-URLLW,5,20.26,98.77,Month-to-month,Mailed check,No,No internet service,No
+1773-SFCNZ,9,74.44,732.42,Month-to-month,Electronic check,Fiber optic,No,Yes
+7621-TSUND,30,105.72,2904.93,One year,Mailed check,Fiber optic,Yes,No
+8557-LNJEY,2,19.93,40.88,Month-to-month,Mailed check,No,No internet service,Yes
+8034-QKVOL,38,103.16,3810.91,Month-to-month,Mailed check,Fiber optic,No,Yes
+5054-FCOXB,57,23.51,1440.96,Month-to-month,Electronic check,No,No internet service,No
+8724-VHQET,72,22.79,1657.47,Month-to-month,Electronic check,No,No internet service,No
+7304-JBZLX,15,52.27,759.15,Month-to-month,Electronic check,DSL,No,Yes
+7101-UTFJM,56,117.81,6527.03,One year,Bank transfer,Fiber optic,Yes,No
+5480-BOETR,9,65.67,574.15,Month-to-month,Credit card,DSL,No,Yes
+9302-TJZKI,59,67.34,3924.47,One year,Bank transfer,DSL,No,No
+9149-JBMUE,34,102.05,3424.09,Month-to-month,Mailed check,Fiber optic,No,No
+5166-DRMIF,51,23.76,1175.35,Two year,Electronic check,No,No internet service,No
+6080-RYLEV,14,72.19,1021.58,Month-to-month,Credit card,DSL,No,No
+6667-SCITV,27,100.6,2758.71,Month-to-month,Electronic check,Fiber optic,Yes,No
+4916-UVKXH,20,91.36,1754.38,Month-to-month,Electronic check,Fiber optic,No,No
+3156-RQDVF,29,52.21,1413.66,Month-to-month,Electronic check,DSL,No,Yes
+8244-AUUUR,27,21.04,575.15,Month-to-month,Electronic check,No,No internet service,No
+5244-SHUOL,69,25.13,1770.86,One year,Credit card,No,No internet service,No
+5550-OADGC,35,54.04,1946.65,Month-to-month,Electronic check,DSL,No,Yes
+4956-RRMWO,12,71.86,881.33,Month-to-month,Electronic check,DSL,Yes,No
+1712-TOQOO,47,27.07,1352.33,Month-to-month,Electronic check,No,No internet service,No
+1815-OUHPA,61,57.18,3627.09,Two year,Credit card,DSL,No,No
+4127-LZFHK,56,52.92,3281.19,Two year,Credit card,DSL,Yes,No
+9933-WAGVB,35,24.5,963.85,One year,Credit card,No,No internet service,No
+8701-HXHLR,37,18.59,639.46,One year,Credit card,No,No internet service,No
+2136-ONUZR,42,102.84,3939.68,One year,Credit card,Fiber optic,No,No
+4682-KKVIE,65,91.6,5952.24,One year,Bank transfer,Fiber optic,No,No
+4008-ACCUS,12,22.91,280.46,Month-to-month,Electronic check,No,No internet service,No
+7270-MSEXN,27,99.99,2691.54,One year,Mailed check,Fiber optic,Yes,No
+9442-DMSML,65,91.21,6095.5,Two year,Mailed check,Fiber optic,No,No
+2495-JGHRQ,39,21.41,825.96,Month-to-month,Bank transfer,No,No internet service,No
+6464-JYCID,43,81.1,3390.5,One year,Electronic check,Fiber optic,No,No
+4050-ZJXMS,23,86.86,1954.4,Month-to-month,Electronic check,Fiber optic,No,Yes
+5116-GTZGU,22,107.48,2345.63,Month-to-month,Bank transfer,Fiber optic,No,Yes
+3350-SULTH,15,74.82,1160.17,Month-to-month,Electronic check,Fiber optic,No,No
+1713-CLXDL,46,82.96,3741.86,One year,Electronic check,Fiber optic,No,No
+7336-FSHVP,52,83.77,4305.69,Two year,Electronic check,Fiber optic,Yes,No
+5922-EMWAT,12,87.37,1072.35,Month-to-month,Bank transfer,Fiber optic,No,Yes
+5434-SRLIQ,72,19.7,1407.12,Month-to-month,Electronic check,No,No internet service,No
+2262-PCQQC,4,101.71,425.01,Month-to-month,Electronic check,Fiber optic,No,Yes
+7817-KUBEM,13,47.1,589.78,Month-to-month,Electronic check,DSL,No,Yes
+2694-IRDRC,63,69.96,4207.14,Two year,Credit card,DSL,Yes,No
+2576-PUEHY,17,58.03,998.53,Month-to-month,Electronic check,DSL,Yes,No
+9907-PLJPP,8,22.75,184.94,Month-to-month,Electronic check,No,No internet service,No
+3652-ADYKM,14,77.6,1048.81,Month-to-month,Credit card,Fiber optic,No,Yes
+5203-UBCHM,40,71.91,3030.99,Two year,Credit card,DSL,Yes,No
+7040-MLYEO,5,27.03,145.56,Month-to-month,Electronic check,No,No internet service,No
+5880-MUGYI,43,56.65,2374.77,One year,Mailed check,DSL,Yes,No
+5905-NWLHA,23,72.59,1768.9,Month-to-month,Electronic check,DSL,No,Yes
+4273-VAXOD,3,21.43,58.16,Month-to-month,Bank transfer,No,No internet service,Yes
+3719-OICRR,1,92.99, ,One year,Mailed check,Fiber optic,No,No
+2069-HGRSS,36,105.67,3673.6,Month-to-month,Credit card,Fiber optic,Yes,No
+9448-TICPX,52,20.29,1096.27,One year,Credit card,No,No internet service,No
+9776-FGADO,6,22.5,129.81,Month-to-month,Mailed check,No,No internet service,Yes
+5921-JIVLV,72,46.03,3305.08,One year,Electronic check,DSL,No,No
+9668-IFYQH,5,24.77,119.84,One year,Credit card,No,No internet service,No
+6596-NXGZY,50,86.91,4308.32,One year,Credit card,Fiber optic,No,Yes
+2626-ENBHL,2,76.75,164.74,Month-to-month,Bank transfer,DSL,Yes,No
+9724-ZDXCT,36,20.97,751.66,One year,Electronic check,No,No internet service,No
+8610-XFXDN,57,108.71,6719.53,Two year,Credit card,Fiber optic,No,No
+5225-IAUIR,6,19.77,116.79,Month-to-month,Bank transfer,No,No internet service,Yes
+4691-JXCTT,3,95.1,302.32,Month-to-month,Credit card,Fiber optic,No,Yes
+4419-GAYYG,50,82.24,3844.61,Two year,Bank transfer,Fiber optic,No,No
+1287-DBVXD,14,55.45,767.4,Month-to-month,Mailed check,DSL,Yes,No
+7720-EJPSW,58,19.35,1098.23,One year,Mailed check,No,No internet service,No
+1403-FHIZU,28,97.19,2888.7,One year,Bank transfer,Fiber optic,No,No
+3883-ZMNLD,13,51.0,667.91,Month-to-month,Credit card,DSL,No,No
+9409-AEFHD,62,67.18,3817.27,One year,Bank transfer,DSL,Yes,No
+1161-RZDHN,46,117.62,5126.98,One year,Mailed check,Fiber optic,Yes,No
+9347-STPKF,17,53.48,872.33,Month-to-month,Electronic check,DSL,No,No
+8778-UASCT,55,77.0,4393.23,Two year,Bank transfer,Fiber optic,Yes,No
+8433-DLDOY,38,75.14,2947.26,Month-to-month,Credit card,Fiber optic,No,Yes
+1727-KZHDM,10,47.58,470.08,Month-to-month,Electronic check,DSL,No,Yes
+5575-RIYNH,48,88.92,4174.51,Two year,Bank transfer,Fiber optic,No,No
+9642-YMAPO,3,66.34,204.72,Month-to-month,Credit card,DSL,No,Yes
+2333-QVCSD,72,21.17,1455.37,Two year,Bank transfer,No,No internet service,No
+7739-KAZEP,12,19.81,242.07,Month-to-month,Electronic check,No,No internet service,Yes
+2633-YTULM,1,63.22,,Month-to-month,Electronic check,DSL,No,No
+6708-UWARC,13,81.95,1053.65,Month-to-month,Electronic check,Fiber optic,No,No
+3591-VGUMG,42,100.23,4276.62,One year,Electronic check,Fiber optic,Yes,No
+4008-NTPYW,49,26.9,1323.48,Two year,Bank transfer,No,No internet service,No
+7780-PHKDJ,28,88.03,2513.88,Two year,Bank transfer,Fiber optic,Yes,No
+9338-LCQZW,67,97.54,6186.44,Two year,Bank transfer,Fiber optic,Yes,No
+3466-LNGGG,43,25.76,1134.91,One year,Bank transfer,No,No internet service,No
+9951-TVVYC,35,70.75,2577.93,One year,Electronic check,DSL,Yes,Yes
+8934-BMPJD,6,101.31,615.66,Month-to-month,Electronic check,Fiber optic,No,Yes
+2730-VIIYD,58,73.18,4346.51,Two year,Mailed check,DSL,Yes,No
+9237-XPEEH,64,98.72,6290.3,One year,Electronic check,Fiber optic,Yes,No
+6196-DLDOA,58,98.55,5919.69,Two year,Credit card,Fiber optic,Yes,No
+7381-BFEVB,3,24.97,75.11,Month-to-month,Electronic check,No,No internet service,No
+4863-PNRUK,14,99.0,1322.36,Month-to-month,Mailed check,Fiber optic,No,No
+8453-IZNTW,49,70.1,3547.59,One year,Electronic check,DSL,Yes,No
+8133-WNBME,5,21.94,102.53,Month-to-month,Electronic check,No,No internet service,No
+9002-GFGQO,12,25.96,315.04,Month-to-month,Electronic check,No,No internet service,Yes
+9539-KHBAJ,34,85.66,2867.68,Two year,Bank transfer,Fiber optic,Yes,No
+9332-NXCCV,25,75.7,1858.58,Month-to-month,Mailed check,Fiber optic,No,No
+1960-BKYRC,15,54.35,820.86,Month-to-month,Bank transfer,DSL,No,No
+8534-VUXGZ,5,79.91,388.21,Month-to-month,Electronic check,Fiber optic,No,Yes
+3886-UPUQQ,3,69.9,214.0,Month-to-month,Mailed check,DSL,Yes,No
+6546-UTDVN,37,56.93,2111.2,One year,Credit card,DSL,Yes,No
+3907-NZWVM,54,24.41,1285.59,Two year,Mailed check,No,No internet service,No
+8057-KRQGG,33,97.57,3392.16,Two year,Electronic check,Fiber optic,Yes,No
+1550-DLMEK,37,54.57,2035.63,One year,Electronic check,DSL,Yes,No
+6437-GIJNJ,49,57.75,2901.15,One year,Electronic check,DSL,Yes,No
+7632-ILJER,4,23.2,98.06,Month-to-month,Credit card,No,No internet service,No
+3119-HUYRX,57,65.99,3972.1,Two year,Bank transfer,DSL,No,No
+8687-MUILN,8,61.95,507.09,Month-to-month,Mailed check,DSL,Yes,No
+9644-WMQFU,46,50.98,2316.69,Month-to-month,Bank transfer,DSL,No,No
+5977-NTQBH,61,52.85,3039.48,Two year,Bank transfer,DSL,No,Yes
+2590-TAFPS,52,52.85,2770.92,Two year,Bank transfer,DSL,Yes,No
+5529-WXDYP,8,18.73,156.4,Month-to-month,Electronic check,No,No internet service,No
+6725-CQSPC,48,117.34,5712.14,One year,Bank transfer,Fiber optic,Yes,No
+5709-YSDYY,7,79.65,480.73,Month-to-month,Electronic check,Fiber optic,Yes,Yes
+2524-UKPLU,61,74.37,4694.45,Month-to-month,Electronic check,Fiber optic,No,Yes
+9969-UYYCG,4,112.95,468.63,Month-to-month,Electronic check,Fiber optic,Yes,Yes
+7496-PBCNQ,26,97.53,2505.23,Month-to-month,Bank transfer,Fiber optic,No,Yes
+2509-EDOAO,28,87.75,2554.14,Month-to-month,Mailed check,Fiber optic,No,Yes
+5283-MRNST,27,96.91,2682.29,Month-to-month,Bank transfer,Fiber optic,No,Yes
+9281-UNMGP,7,109.2,743.44,Month-to-month,Electronic check,Fiber optic,No,No
+2252-YVDUD,13,19.39,264.89,Month-to-month,Credit card,No,No internet service,No
+7491-CMRSK,64,85.98,5223.74,Two year,Electronic check,Fiber optic,Yes,No
+9294-UFRSI,49,26.24,1282.82,One year,Credit card,No,No internet service,No
+7644-XVTQH,49,73.42,3574.99,Two year,Credit card,DSL,Yes,No
+8157-JNIIE,5,111.75,540.3,Month-to-month,Mailed check,Fiber optic,No,No
+9651-DCYOL,56,82.5,4676.14,One year,Mailed check,Fiber optic,No,No
+7637-JDSEO,49,78.35,4040.38,Two year,Credit card,DSL,Yes,No
+9541-YJUPM,6,21.59,136.01,Month-to-month,Bank transfer,No,No internet service,No
+2259-JQZAS,22,71.45,1617.4,Month-to-month,Electronic check,DSL,Yes,No
+8617-YLDHW,19,70.48,1248.28,Month-to-month,Bank transfer,DSL,No,No
+8901-QDDMP,25,20.04,474.23,Month-to-month,Electronic check,No,No internet service,No
+1291-ROACL,6,56.17,339.26,Month-to-month,Mailed check,DSL,Yes,No
+7503-VLHZL,4,93.98,375.41,Month-to-month,Mailed check,Fiber optic,No,Yes
+3838-LAHNX,18,105.28,1857.28,Month-to-month,Bank transfer,Fiber optic,No,Yes
+7644-UOCKZ,1,19.21,,One year,Bank transfer,No,No internet service,No
+1397-WRHUV,59,105.59,6256.19,Month-to-month,Electronic check,Fiber optic,No,Yes
+1388-CRZAR,58,83.75,4962.89,Month-to-month,Mailed check,Fiber optic,No,No
+2228-QQCRX,27,22.16,621.96,One year,Mailed check,No,No internet service,No
+8770-AGGLD,5,83.61,418.97,Month-to-month,Mailed check,Fiber optic,No,Yes
+8689-UVFAX,3,26.7,88.4,Month-to-month,Mailed check,No,No internet service,No
+3600-RXAAA,25,19.68,473.49,Month-to-month,Bank transfer,No,No internet service,No
+2406-BVPZU,8,100.19,782.09,Month-to-month,Electronic check,Fiber optic,Yes,No
+9668-GHWGB,4,19.83,76.33,Month-to-month,Electronic check,No,No internet service,No
+7022-UZYDU,9,108.93,1041.65,Month-to-month,Mailed check,Fiber optic,No,Yes
+8615-SVVLB,31,67.94,2173.71,Month-to-month,Electronic check,DSL,No,Yes
+5105-FCDSN,45,51.01,2245.49,Two year,Mailed check,DSL,No,No
+5858-TOQCW,68,81.8,5370.19,Two year,Bank transfer,Fiber optic,No,No
+5039-EVTBF,14,55.45,819.3,Month-to-month,Mailed check,DSL,No,Yes
+1141-HCSNZ,7,86.43,613.76,Month-to-month,Electronic check,Fiber optic,No,No
+7744-PNBBQ,49,110.65,5727.73,Month-to-month,Mailed check,Fiber optic,Yes,Yes
+1039-BFWLS,58,99.77,5772.74,Two year,Credit card,Fiber optic,Yes,No
+4704-EJCUE,52,56.84,3016.16,Two year,Bank transfer,DSL,No,No
+4387-ZPLOU,72,24.98,1820.16,Month-to-month,Electronic check,No,No internet service,No
+3290-QWOLD,7,88.69,605.33,Month-to-month,Electronic check,Fiber optic,No,Yes
+3234-YOHKP,12,47.85,570.89,Month-to-month,Electronic check,DSL,No,Yes
+5837-SGQLY,46,80.12,3510.93,Two year,Bank transfer,Fiber optic,Yes,No
+2421-DMNRK,61,83.02,5164.31,Two year,Credit card,Fiber optic,No,No
+9223-MDDZD,41,94.92,4010.22,Month-to-month,Electronic check,Fiber optic,No,Yes
+9530-HCHPL,23,74.8,1788.54,One year,Electronic check,Fiber optic,No,No
+8070-PKQZK,9,60.5,559.02,Month-to-month,Electronic check,DSL,No,Yes
+2380-KVFYP,69,20.93,1436.76,One year,Mailed check,No,No internet service,No
+6414-IXAHK,69,105.4,7724.07,Two year,Credit card,Fiber optic,Yes,No
+5295-MDFCO,30,50.85,1579.95,Month-to-month,Electronic check,DSL,Yes,No
+4157-OPSOQ,11,89.17,1035.35,Month-to-month,Electronic check,Fiber optic,No,Yes
+6284-QQIGU,51,77.75,4195.44,One year,Mailed check,Fiber optic,Yes,Yes
+4084-OFLNQ,21,83.21,1738.63,Month-to-month,Electronic check,Fiber optic,No,Yes
+5737-JZNVT,61,76.17,4718.46,Two year,Mailed check,Fiber optic,Yes,No
+6024-XDXWN,12,95.67,1183.61,Month-to-month,Electronic check,Fiber optic,Yes,Yes
+7600-NGUGI,58,108.48,6002.63,Two year,Mailed check,Fiber optic,Yes,No
+5673-VJMBD,29,47.01,1301.83,Month-to-month,Electronic check,DSL,No,No
+1503-BWVVB,26,66.06,1628.29,Month-to-month,Mailed check,DSL,No,No
+1698-HOIME,5,23.76,118.29,Month-to-month,Mailed check,No,No internet service,No
+7577-IBTXA,13,90.7,1163.38,Month-to-month,Electronic check,Fiber optic,No,Yes
+4930-VSWKJ,47,94.78,4198.84,Month-to-month,Credit card,Fiber optic,No,No
+7382-DGPRD,69,54.08,3753.81,One year,Mailed check,DSL,No,No
+5574-JNYBZ,14,106.04,1478.88,Month-to-month,Credit card,Fiber optic,Yes,No
+5046-ULIUR,10,67.39,705.77,Month-to-month,Credit card,DSL,No,Yes
+2296-STKYQ,8,67.35,582.18,Month-to-month,Electronic check,DSL,No,Yes
+4002-ARFTN,37,52.08,1962.14,Month-to-month,Electronic check,DSL,No,Yes
+5200-ESEKV,52,97.12,4909.51,Two year,Credit card,Fiber optic,No,No
+9283-ZYOFV,47,81.87,3947.43,Two year,Bank transfer,Fiber optic,Yes,No
+8214-ZQDNL,7,64.86,454.19,Month-to-month,Electronic check,DSL,Yes,No
+8586-KICVT,36,44.08,1571.64,One year,Bank transfer,DSL,No,Yes
+1371-LMMXD,66,77.32,4927.25,One year,Bank transfer,Fiber optic,No,No
+3757-EGXYB,72,102.66,7254.27,Two year,Credit card,Fiber optic,Yes,No
+6688-GFHFM,2,106.6,211.68,Month-to-month,Bank transfer,Fiber optic,No,Yes
+9960-PSMAC,5,51.47,265.63,Month-to-month,Credit card,DSL,Yes,No
+3419-GVVWQ,18,93.02,1708.59,Month-to-month,Bank transfer,Fiber optic,No,No
+6005-QKRUT,56,24.23,1455.96,Two year,Bank transfer,No,No internet service,No
+6524-BSJTO,32,109.09,3585.04,One year,Bank transfer,Fiber optic,No,No
+8930-IYVIM,45,69.65,3187.44,Month-to-month,Credit card,DSL,Yes,No
+5782-TRWJN,24,73.43,1740.73,Month-to-month,Credit card,Fiber optic,No,No
+4877-XHPDW,38,75.31,2743.02,One year,Credit card,Fiber optic,No,No
+4457-IPMWN,72,69.07,4859.68,Two year,Credit card,DSL,Yes,No
+5652-CAKZX,38,56.47,2085.79,Month-to-month,Mailed check,DSL,Yes,No
+6660-QKEAI,35,26.85,843.49,One year,Mailed check,No,No internet service,No
+3848-EGAPY,4,115.09,441.79,Month-to-month,Credit card,Fiber optic,Yes,Yes
+7217-LKHDP,18,27.04,517.91,Month-to-month,Electronic check,No,No internet service,No
+6098-AKHES,19,81.6,1573.26,Month-to-month,Electronic check,Fiber optic,No,No
+5732-QSZUQ,56,99.83,5506.28,Two year,Bank transfer,Fiber optic,No,No
+8911-MZTQX,22,63.89,1427.98,Two year,Bank transfer,DSL,No,No
+5635-SHZQU,5,70.53,325.1,Month-to-month,Mailed check,Fiber optic,No,No
+5146-WBCNT,28,51.97,1471.58,Month-to-month,Electronic check,DSL,No,No
+8282-LQOYR,10,84.39,887.02,Month-to-month,Electronic check,Fiber optic,Yes,Yes
+4751-ZCZEH,3,55.12,164.56,Month-to-month,Electronic check,DSL,No,No
+8393-TZTQJ,15,109.98,1532.77,Month-to-month,Electronic check,Fiber optic,No,Yes
+1042-DHBNU,12,111.86,1320.09,Month-to-month,Electronic check,Fiber optic,Yes,Yes
+9669-MWZWM,28,58.8,1730.65,Month-to-month,Bank transfer,DSL,Yes,No
+3927-ZGKBU,12,59.9,726.24,Month-to-month,Electronic check,DSL,No,Yes
+6848-CFOOU,13,20.23,248.07,Month-to-month,Electronic check,No,No internet service,No
+3394-YLVGA,63,52.32,3608.32,Two year,Mailed check,DSL,No,No
+1495-JYBJC,7,45.95,305.52,Month-to-month,Mailed check,DSL,No,Yes
+9384-RTSRU,62,69.28,4253.62,One year,Credit card,DSL,Yes,No
+1073-WTTKU,45,97.25,4194.66,Two year,Mailed check,Fiber optic,No,No
+4436-BXGCQ,42,111.56,4491.35,One year,Mailed check,Fiber optic,Yes,Yes
+3102-WLAYN,12,76.15,897.27,Month-to-month,Bank transfer,DSL,Yes,No
+3366-RNATK,2,75.88,155.62,Month-to-month,Electronic check,Fiber optic,No,No
+7298-XPRGG,28,100.95,2972.51,One year,Credit card,Fiber optic,No,No
+4735-WNJUW,31,48.04,1466.24,Month-to-month,Credit card,DSL,No,Yes
+9122-HSPLK,8,21.86,167.81,Month-to-month,Mailed check,No,No internet service,No
+2030-HOXWE,31,23.14,731.07,Month-to-month,Credit card,No,No internet service,No
+7113-CRILS,26,45.48,1206.51,Month-to-month,Electronic check,DSL,No,Yes
+4823-UNZQH,14,75.74,1070.56,Month-to-month,Electronic check,Fiber optic,No,Yes
+7977-KNDDO,53,58.13,3114.87,One year,Electronic check,DSL,Yes,No
+2680-ZWSTP,7,47.83,333.3,Month-to-month,Electronic check,DSL,No,No
+1542-KMXFM,11,109.17,1205.58,Month-to-month,Electronic check,Fiber optic,No,Yes
+4096-DCJCB,65,81.4,5252.56,Two year,Bank transfer,Fiber optic,No,No
+4157-FOAHL,15,90.55,1416.4,Month-to-month,Mailed check,Fiber optic,No,Yes
+9668-QWILK,39,79.9,3393.86,One year,Electronic check,DSL,Yes,No
+8986-YZTNO,29,61.0,1781.71,Month-to-month,Mailed check,DSL,No,No
+9824-HJXKG,13,22.2,288.52,Month-to-month,Electronic check,No,No internet service,No
+6044-IXXHN,67,26.87,1818.71,Two year,Mailed check,No,No internet service,No
+9855-TFPQQ,13,50.67,641.37,Month-to-month,Electronic check,DSL,No,No
+1225-HWGHI,13,76.72,1027.88,Month-to-month,Bank transfer,Fiber optic,No,Yes
+2596-EJWAH,53,98.52,5313.71,Two year,Bank transfer,Fiber optic,Yes,No
+1545-OGUPU,20,87.37,1718.01,One year,Credit card,Fiber optic,No,No
+6714-LWMYZ,24,103.27,2567.91,One year,Electronic check,Fiber optic,No,No
+6301-RGVRX,9,18.88,170.05,Month-to-month,Electronic check,No,No internet service,No
+3403-UMEEO,14,62.53,841.45,Month-to-month,Credit card,DSL,No,Yes
+3875-CLQIY,58,99.56,5855.69,One year,Electronic check,Fiber optic,No,No
+8015-NYLDA,44,27.25,1210.37,Month-to-month,Electronic check,No,No internet service,No
+9442-YTCHB,6,48.37,301.37,Month-to-month,Electronic check,DSL,No,No
+1461-GOBZL,72,57.39,4269.52,Two year,Mailed check,DSL,Yes,No
+3374-NUIBB,18,115.6,2071.71,Month-to-month,Mailed check,Fiber optic,Yes,No
+8667-CQJUB,25,102.62,2517.05,Month-to-month,Electronic check,Fiber optic,Yes,Yes
+9080-SLFZH,8,77.14,617.16,Month-to-month,Mailed check,Fiber optic,Yes,Yes
+5414-KFKDA,29,78.83,2319.29,Month-to-month,Credit card,Fiber optic,Yes,Yes
+3609-CKWEA,40,109.27,4455.38,One year,Electronic check,Fiber optic,Yes,No
+1999-NHMAI,41,67.02,2780.95,Two year,Electronic check,DSL,Yes,No
+4691-LOUMV,5,93.31,464.86,Month-to-month,Bank transfer,Fiber optic,No,Yes
+5767-GFIPG,21,113.33,2474.82,Month-to-month,Mailed check,Fiber optic,Yes,No
+9227-MWRIF,8,20.67,160.9,Month-to-month,Credit card,No,No internet service,No
+7695-IGYMB,5,48.81,268.25,Month-to-month,Electronic check,DSL,No,Yes
+5452-LWSED,34,62.41,2186.71,Month-to-month,Mailed check,DSL,No,Yes
+6432-BIDAX,53,26.44,1338.12,Two year,Credit card,No,No internet service,No
+1808-AYEVA,20,57.96,1167.79,Month-to-month,Electronic check,DSL,Yes,Yes
+2382-CSQMG,22,64.44,1461.5,Month-to-month,Bank transfer,DSL,No,Yes
+1799-OFPRW,54,19.87,1057.99,Two year,Bank transfer,No,No internet service,No
+5445-AHWNQ,13,76.39,933.68,Month-to-month,Bank transfer,Fiber optic,No,No
+5120-EXUZW,72,71.05,4902.98,Two year,Mailed check,DSL,No,No
+3620-GGXOL,30,53.54,1641.03,Month-to-month,Electronic check,DSL,Yes,No
+9714-PXZCJ,23,44.73,956.58,Month-to-month,Electronic check,DSL,No,Yes
+7607-VDIOU,64,25.47,1535.58,Two year,Credit card,No,No internet service,No
+2016-PHFNK,4,84.59,345.63,Month-to-month,Electronic check,Fiber optic,No,Yes
+6721-IVCWA,4,55.9,221.61,Month-to-month,Electronic check,DSL,No,Yes
+7623-JJASE,6,109.89,640.99,Month-to-month,Credit card,Fiber optic,Yes,Yes
+6932-SVSHT,27,55.4,1466.2,One year,Mailed check,DSL,Yes,Yes
+8433-IDXDP,31,63.51,1852.98,One year,Bank transfer,DSL,No,No
+3126-DUDRS,42,53.41,2286.69,Month-to-month,Electronic check,DSL,No,Yes
+1542-EUNDZ,31,79.98,2399.39,One year,Bank transfer,Fiber optic,Yes,No
+3384-AYAOZ,22,64.62,1391.17,One year,Electronic check,DSL,No,No
+6200-PKDOX,2,82.7,167.69,Month-to-month,Electronic check,Fiber optic,No,No
+1819-WKNEQ,16,112.76,1785.64,Month-to-month,Mailed check,Fiber optic,Yes,No
+2641-HSBLP,9,115.02,1006.0,Month-to-month,Electronic check,Fiber optic,Yes,Yes
+2188-HIRZV,7,69.47,447.59,Month-to-month,Electronic check,DSL,No,Yes
+2707-ABPEG,5,53.67,272.29,Month-to-month,Electronic check,DSL,No,No
+8626-WVGQP,60,51.1,3075.69,Month-to-month,Bank transfer,DSL,No,No
+2667-ONKTR,11,107.39,1156.84,Month-to-month,Electronic check,Fiber optic,No,No
+5793-STOGT,3,94.98,273.12,Month-to-month,Electronic check,Fiber optic,Yes,Yes
+7458-ZDKYN,58,71.23,4133.45,One year,Mailed check,DSL,Yes,No
+9483-AAUJN,15,25.94,396.58,Month-to-month,Electronic check,No,No internet service,No
+4852-KYCUX,72,87.44,6320.3,Two year,Credit card,Fiber optic,Yes,No
+6916-KERMD,72,53.57,4109.76,Two year,Bank transfer,DSL,Yes,No
+4236-ZGERF,39,62.74,2515.84,One year,Credit card,DSL,No,No
+9279-WZXGF,49,61.71,3010.81,Two year,Credit card,DSL,No,No
+4083-MWTQW,44,58.11,2632.35,Two year,Credit card,DSL,Yes,No
+6812-JKNCT,30,94.14,2829.7,Month-to-month,Bank transfer,Fiber optic,No,Yes
+6874-TNUYO,36,73.71,2658.36,One year,Electronic check,DSL,Yes,No
+4999-CUXSW,16,21.65,364.36,Month-to-month,Credit card,No,No internet service,No
+8750-UNCAF,44,79.42,3368.95,One year,Credit card,Fiber optic,No,No
+4879-TLAFZ,72,100.18,7219.69,Month-to-month,Mailed check,Fiber optic,No,No
+9892-JUSYX,10,102.79,1076.82,Month-to-month,Electronic check,Fiber optic,No,Yes
+6658-KQIJP,18,116.53,2123.46,Month-to-month,Electronic check,Fiber optic,Yes,No
+6142-PKKAP,58,19.83,1133.16,Two year,Bank transfer,No,No internet service,No
+6182-YNMBF,12,26.5,296.3,Month-to-month,Electronic check,No,No internet service,No
+4042-JJKTD,2,101.9,185.29,Month-to-month,Mailed check,Fiber optic,No,Yes
+3990-EIRBI,20,65.06,1409.26,Month-to-month,Electronic check,DSL,No,Yes
+1213-YSGFC,36,82.46,3005.19,Month-to-month,Mailed check,Fiber optic,No,Yes
+5255-TPWIH,52,44.67,2268.57,Two year,Mailed check,DSL,No,No
+5302-FZEMN,27,97.32,2664.37,One year,Electronic check,Fiber optic,Yes,No
+1513-MLGDB,24,81.29,1877.01,Month-to-month,Electronic check,Fiber optic,No,Yes
+1077-MCYGQ,5,81.46,401.9,Month-to-month,Bank transfer,Fiber optic,No,Yes
+7061-MWCGG,19,108.87,1990.68,Month-to-month,Mailed check,Fiber optic,No,Yes
+2218-HITHW,24,54.59,1236.1,Month-to-month,Credit card,DSL,Yes,No
+7954-XCZPZ,60,115.67,6355.84,Two year,Credit card,Fiber optic,Yes,No
+4193-YPBKD,27,59.11,1493.98,One year,Credit card,DSL,No,No
+9471-HFOLC,59,26.04,1599.12,Month-to-month,Mailed check,No,No internet service,No
+8348-VTQKO,63,87.69,5306.39,One year,Credit card,Fiber optic,Yes,No
+5688-ECGLE,12,63.02,772.42,Month-to-month,Credit card,DSL,No,Yes
+1960-WJPNT,51,99.43,5264.97,One year,Credit card,Fiber optic,Yes,No
+7658-HWJVK,34,71.72,2440.1,Month-to-month,Electronic check,DSL,No,Yes
+1998-TAUBF,56,76.71,4244.46,One year,Bank transfer,Fiber optic,No,No
+6430-YKDGX,52,77.8,4067.13,Month-to-month,Electronic check,Fiber optic,No,No
+7540-CKGEW,56,116.31,6404.82,Two year,Electronic check,Fiber optic,Yes,No
+6559-EQKBL,9,79.71,751.94,Month-to-month,Bank transfer,Fiber optic,Yes,Yes
+2667-GWSDW,48,24.21,1249.31,Month-to-month,Bank transfer,No,No internet service,No
+6168-WTINN,6,78.1,495.78,Month-to-month,Electronic check,Fiber optic,Yes,No
+7479-GIGHE,24,78.81,1728.66,Month-to-month,Electronic check,Fiber optic,Yes,Yes
+1328-YBXAU,10,94.68,930.25,Month-to-month,Credit card,Fiber optic,No,Yes
+3955-NHMLN,30,99.21,2976.8,One year,Electronic check,Fiber optic,Yes,No
+4539-NVLJD,42,23.66,1012.13,One year,Electronic check,No,No internet service,No
+4237-DEYCM,19,22.76,402.56,Month-to-month,Bank transfer,No,No internet service,No
+8508-YDEJO,34,72.27,2285.82,One year,Credit card,DSL,Yes,No
+9638-FEGWA,26,79.77,2182.43,One year,Bank transfer,DSL,Yes,No
+4421-DEXAI,26,52.27,1328.63,Month-to-month,Mailed check,DSL,No,Yes
+9238-PBMZK,22,59.7,1235.26,Month-to-month,Electronic check,DSL,Yes,No
+5757-NREVZ,42,82.89,3327.69,Month-to-month,Electronic check,Fiber optic,No,Yes
+2282-VVTJM,9,66.9,611.5,Month-to-month,Bank transfer,DSL,No,No
+8552-DVXRI,55,90.46,4811.6,Two year,Credit card,Fiber optic,Yes,No
+6032-BYIBU,37,64.3,2402.09,Two year,Mailed check,DSL,No,No
+6918-QBTQU,45,63.38,2740.44,One year,Mailed check,DSL,Yes,No
+8445-FFYNL,14,95.14,1239.03,Month-to-month,Electronic check,Fiber optic,No,Yes
+3584-QTAOZ,36,104.65,3982.05,One year,Electronic check,Fiber optic,No,Yes
+3525-HWBKL,57,91.1,5275.41,One year,Mailed check,Fiber optic,No,No
+8180-DLDUQ,4,22.78,89.9,Month-to-month,Electronic check,No,No internet service,No
+5470-KDXQI,65,20.9,1330.17,Two year,Credit card,No,No internet service,No
+4725-SSLHR,33,91.18,3185.25,Month-to-month,Electronic check,Fiber optic,No,Yes
+6924-PBMPY,15,51.87,796.46,Month-to-month,Bank transfer,DSL,No,No
+5730-IOECR,12,69.31,869.87,Month-to-month,Mailed check,DSL,No,No
+9875-VPBZL,10,22.0,214.86,Month-to-month,Bank transfer,No,No internet service,No
+3606-XTTHZ,41,81.05,3329.78,Two year,Credit card,Fiber optic,Yes,No
+5075-NTREH,8,79.32,644.77,Month-to-month,Electronic check,Fiber optic,No,No
+4250-YSJTT,29,91.99,2609.01,Month-to-month,Electronic check,Fiber optic,No,No
+4547-KXODS,5,71.49,356.08,Month-to-month,Bank transfer,DSL,No,Yes
+6306-NSXIK,3,88.42,259.07,Month-to-month,Electronic check,Fiber optic,Yes,Yes
+2705-QKISK,39,20.88,827.32,Month-to-month,Electronic check,No,No internet service,No
+5179-LGDVC,53,22.16,1112.4,Month-to-month,Electronic check,No,No internet service,No
+3923-RDRTR,39,79.03,3152.69,One year,Credit card,DSL,Yes,No
+3745-AXIUF,24,105.34,2559.58,Month-to-month,Electronic check,Fiber optic,No,Yes
+2461-UYWTG,58,54.49,3134.72,Two year,Bank transfer,DSL,Yes,No
+9218-REDWH,14,24.02,342.33,Month-to-month,Electronic check,No,No internet service,No
+7893-DHHHR,54,73.76,3924.9,One year,Bank transfer,DSL,Yes,No
+9229-XTFYO,41,108.52,4330.05,Two year,Mailed check,Fiber optic,Yes,No
+5913-STYPP,36,58.67,2158.06,Month-to-month,Credit card,DSL,No,No
+7709-GIQBI,6,100.47,616.97,Month-to-month,Bank transfer,Fiber optic,No,No
+7461-ZNKLR,53,94.09,4885.58,Two year,Bank transfer,Fiber optic,No,No
+5900-AOKSW,43,50.04,2100.68,Month-to-month,Electronic check,DSL,No,Yes
+9662-PJLEY,43,19.0,811.02,One year,Credit card,No,No internet service,No
+8625-WIIWO,29,21.83,619.09,Month-to-month,Bank transfer,No,No internet service,No
+7341-MLQVI,27,19.06,546.01,Month-to-month,Electronic check,No,No internet service,No
+8282-GKXYY,23,61.85,1440.56,Month-to-month,Electronic check,DSL,Yes,Yes
+3844-VYZAT,72,111.14,8006.75,Two year,Electronic check,Fiber optic,Yes,No
+9970-TGTCM,13,105.3,1317.83,Month-to-month,Electronic check,Fiber optic,No,No
+6636-LSGPQ,72,70.47,5223.82,Two year,Electronic check,Fiber optic,No,No
+6704-HHGMP,64,71.99,4494.64,One year,Electronic check,Fiber optic,No,No
+4262-KHFRV,14,97.8,1333.45,Month-to-month,Electronic check,Fiber optic,No,Yes
+3616-WOEJA,42,59.0,2554.58,Month-to-month,Credit card,DSL,No,Yes
+1352-ILUDV,19,75.42,1455.18,Month-to-month,Bank transfer,Fiber optic,No,Yes
+3110-DSUPD,19,68.17,1165.53,Month-to-month,Credit card,DSL,No,No
+2038-KLZHF,30,50.49,,One year,Bank transfer,DSL,No,No
+9513-EAKKQ,16,52.34,841.64,Month-to-month,Mailed check,DSL,Yes,Yes
+8899-YHZQB,10,72.49,715.05,Month-to-month,Electronic check,DSL,Yes,No
+9446-DPUGH,59,23.97,1423.3,One year,Bank transfer,No,No internet service,No
+5285-XFRLC,54,92.46,4631.42,One year,Mailed check,Fiber optic,Yes,Yes
+7397-VOEEL,11,64.78,631.89,Month-to-month,Mailed check,DSL,No,No
+5557-OGNHR,41,26.7,1051.99,One year,Credit card,No,No internet service,No
+8168-QAZAZ,4,18.81,76.09,Month-to-month,Credit card,No,No internet service,No
+1285-NCCRS,42,24.15,883.46,One year,Mailed check,No,No internet service,No
+2064-ZIIHL,72,20.46,1423.41,Month-to-month,Bank transfer,No,No internet service,No
+2600-LFBJR,25,22.77,525.47,Month-to-month,Electronic check,No,No internet service,No
+7867-JIURV,17,87.23,1468.52,Month-to-month,Electronic check,Fiber optic,No,Yes
+9154-VYKKI,13,22.01,308.54,One year,Electronic check,No,No internet service,No
+3117-TSUEM,26,20.21,520.9,One year,Electronic check,No,No internet service,No
+2997-XGDOW,14,68.08,949.02,Month-to-month,Bank transfer,DSL,No,Yes
+9241-CIDIN,48,21.92,1087.48,Two year,Bank transfer,No,No internet service,No
+3525-BNBFA,52,26.48,1378.13,Two year,Electronic check,No,No internet service,No
+1781-LWUCA,12,84.25,1002.31,Month-to-month,Credit card,Fiber optic,No,Yes
+4042-QTVIE,34,26.06,918.88,One year,Bank transfer,No,No internet service,No
+1237-DBWGV,49,92.41,4613.56,Month-to-month,Electronic check,Fiber optic,No,No
+5978-OLVBC,48,92.08,4470.87,Two year,Bank transfer,Fiber optic,Yes,No
+4810-KOTPG,14,99.27,1382.07,Month-to-month,Mailed check,Fiber optic,No,Yes
+3945-TFNOT,7,109.33,754.72,Month-to-month,Mailed check,Fiber optic,Yes,No
+7429-MIJKF,31,22.84,734.02,Month-to-month,Mailed check,No,No internet service,Yes
+6628-FQTZD,5,22.33,110.15,Month-to-month,Credit card,No,No internet service,No
+7837-CIEEE,41,100.33,4316.12,One year,Mailed check,Fiber optic,Yes,No
+1395-VBKSZ,2,23.77,45.55,Month-to-month,Mailed check,No,No internet service,No
+8683-DZQEL,28,56.76,1680.43,Month-to-month,Electronic check,DSL,No,No
+9260-KEWYZ,64,25.32,1651.08,Month-to-month,Credit card,No,No internet service,No
+9601-WLEQF,72,61.99,4290.37,Two year,Mailed check,DSL,Yes,No
+5258-RYHGT,72,94.98,6977.79,Two year,Mailed check,Fiber optic,Yes,No
+1058-OTOJV,26,68.16,1726.06,Month-to-month,Credit card,DSL,Yes,No
+4339-SMANB,30,111.43,3347.37,Month-to-month,Mailed check,Fiber optic,No,No
+9378-PJMQG,16,80.21,1258.38,Month-to-month,Electronic check,Fiber optic,No,Yes
+3595-KGTCV,61,50.96,3092.03,Two year,Mailed check,DSL,No,No
+4136-OEKTH,30,83.11,2587.19,One year,Mailed check,Fiber optic,Yes,No
+2190-NEILO,29,105.15,3112.59,One year,Credit card,Fiber optic,Yes,No
+6754-RVBJA,61,63.47,3697.39,Two year,Bank transfer,DSL,Yes,No
+1084-FPXUQ,13,85.71,1066.63,Month-to-month,Electronic check,Fiber optic,No,Yes
+8003-EVXCM,18,50.12,911.93,One year,Bank transfer,DSL,No,No
+8470-MVYMB,5,70.73,358.5,Month-to-month,Electronic check,DSL,No,No
+4060-FMPMF,20,57.3,1115.08,Month-to-month,Electronic check,DSL,No,Yes
+3710-RAFXC,32,95.13,3237.93,Month-to-month,Credit card,Fiber optic,No,Yes
+4732-FCKNE,32,73.84,2439.77,Month-to-month,Electronic check,Fiber optic,No,No
+1700-DQWEI,58,80.14,4531.81,Two year,Credit card,Fiber optic,Yes,No
+4094-JGBNJ,33,19.11,612.41,Month-to-month,Bank transfer,No,No internet service,No
+4080-GYPKF,60,84.8,,Two year,Electronic check,Fiber optic,No,No
+8210-XAYSC,59,22.76,1325.01,One year,Credit card,No,No internet service,No
+7778-CBCLQ,4,20.7,86.96,One year,Credit card,No,No internet service,No
+4665-DFWZT,52,90.54,4893.49,Two year,Bank transfer,Fiber optic,Yes,No
+1930-VRNDZ,11,44.19,486.77,Month-to-month,Mailed check,DSL,No,Yes
+4983-BFKBI,40,54.53,2240.35,Month-to-month,Electronic check,DSL,No,No
+5215-YCOXU,5,74.12,382.8,Month-to-month,Electronic check,Fiber optic,No,No
+9324-EUZIM,11,74.52,821.63,Month-to-month,Bank transfer,Fiber optic,No,Yes
+5777-MHZYJ,64,50.14,3260.64,Two year,Electronic check,DSL,Yes,No
+8247-KUPMD,25,24.77,633.97,Month-to-month,Electronic check,No,No internet service,No
+6891-IFFZC,10,26.88,274.04,Month-to-month,Mailed check,No,No internet service,Yes
+8186-WAPPJ,14,68.65,931.16,Month-to-month,Electronic check,DSL,Yes,No
+7000-KLLUQ,15,46.89,684.28,Month-to-month,Bank transfer,DSL,No,Yes
+4411-YUYSK,36,73.69,2622.22,One year,Credit card,DSL,No,No
+7956-IHLZO,13,110.95,1401.58,Month-to-month,Credit card,Fiber optic,No,Yes
+4453-MHRJO,40,22.71,854.87,One year,Electronic check,No,No internet service,No
+4328-IZIBJ,49,80.14,4033.03,One year,Mailed check,Fiber optic,Yes,No
+5789-CHENS,52,65.62,3459.52,Two year,Credit card,DSL,No,No
+9716-KWFUO,10,116.84,1105.8,Month-to-month,Electronic check,Fiber optic,Yes,No
+7823-TNGNV,39,67.36,2601.72,One year,Bank transfer,DSL,No,No
+9735-YEPCR,2,95.84,190.27,Month-to-month,Mailed check,Fiber optic,No,Yes
+9931-BRYWK,10,95.27,959.63,Month-to-month,Electronic check,Fiber optic,No,Yes
+1935-YXPZA,48,117.55,5398.21,One year,Mailed check,Fiber optic,Yes,No
+6549-BYRXO,57,78.64,4239.71,One year,Bank transfer,Fiber optic,Yes,No
+1749-AITDW,5,19.85,101.31,Month-to-month,Electronic check,No,No internet service,No
+3155-MFMLA,39,74.92,2742.6,Two year,Credit card,DSL,Yes,No
+6110-UYIWW,7,75.24,521.78,Month-to-month,Mailed check,Fiber optic,No,Yes
+9895-JWOBH,62,55.5,3396.12,One year,Electronic check,DSL,No,No
+7048-ELUDM,41,58.44,2384.22,Two year,Credit card,DSL,Yes,No
+2933-NGZBZ,9,20.69,188.09,Month-to-month,Electronic check,No,No internet service,No
+8126-WWEYP,63,70.11,4699.36,Two year,Mailed check,Fiber optic,No,No
+9659-WPJDC,13,60.99,742.14,One year,Credit card,DSL,No,No
+4507-VNMGO,35,86.25,3124.6,Two year,Credit card,Fiber optic,No,No
+6742-ZSPXL,47,92.72,3919.94,One year,Bank transfer,Fiber optic,No,No
+9414-JDKDD,10,21.24,224.24,One year,Credit card,No,No internet service,No
+8930-UFVBH,10,109.48,1005.34,Month-to-month,Mailed check,Fiber optic,No,No
+7354-HSWBA,46,67.74,3419.72,One year,Bank transfer,DSL,Yes,No
+9460-NNMLR,13,116.83,1495.11,Month-to-month,Electronic check,Fiber optic,Yes,Yes
+6217-EQRCJ,66,54.5,3782.66,Two year,Mailed check,DSL,No,No
+8114-QDBPM,18,44.07,827.66,Month-to-month,Electronic check,DSL,No,No
+9649-NYFLD,15,102.59,1511.98,Month-to-month,Electronic check,Fiber optic,No,No
+6168-EMIEC,72,111.08,7882.67,Two year,Credit card,Fiber optic,Yes,No
+5608-YFKFV,27,45.76,1194.15,Month-to-month,Electronic check,DSL,No,No
+4734-ZGCPQ,8,24.13,199.12,Month-to-month,Mailed check,No,No internet service,No
+9916-WWQJL,36,97.42,3447.71,One year,Credit card,Fiber optic,No,No
+2203-LJAFN,13,75.27,946.45,Month-to-month,Credit card,Fiber optic,No,Yes
+4324-ZMYRB,37,60.58,2289.63,Month-to-month,Electronic check,DSL,No,No
+2831-SOHNX,11,85.96,911.63,Month-to-month,Credit card,Fiber optic,Yes,Yes
+4498-BIYTV,17,44.49,746.38,Month-to-month,Bank transfer,DSL,No,No
+9204-DHBAV,4,70.01,281.24,Month-to-month,Electronic check,DSL,No,No
+9432-ESNBX,14,58.75,801.36,Month-to-month,Electronic check,DSL,No,Yes
+8841-OSKUL,8,67.45,528.99,Month-to-month,Electronic check,DSL,No,No
+9902-BEZHI,5,65.69,348.62,Month-to-month,Mailed check,DSL,No,Yes
+8121-ENHFZ,15,79.81,1187.37,Month-to-month,Mailed check,DSL,Yes,No
+2799-CRWDS,48,22.44,1061.63,One year,Bank transfer,No,No internet service,No
+5867-VDZQV,41,22.35,909.93,One year,Credit card,No,No internet service,No
+4257-YQDXU,14,81.12,1156.32,Month-to-month,Electronic check,Fiber optic,No,Yes
+3701-OKOZX,8,24.13,185.06,Month-to-month,Electronic check,No,No internet service,No
+2939-ZLSTM,41,58.58,2442.82,Two year,Credit card,DSL,No,No
+5109-LWKHJ,61,100.34,6183.37,One year,Credit card,Fiber optic,No,Yes
+2753-KCCSC,20,21.71,403.13,Month-to-month,Bank transfer,No,No internet service,No
+6113-USLFY,13,74.63,1039.82,Month-to-month,Electronic check,Fiber optic,No,Yes
+8516-PCAIE,12,69.87,887.43,Month-to-month,Electronic check,DSL,No,Yes
+8743-FHZVF,47,111.11,5054.94,Two year,Mailed check,Fiber optic,Yes,No
+4451-NRYWZ,60,90.59,5191.37,Two year,Bank transfer,Fiber optic,Yes,No
+1365-GOBJD,51,98.69,5079.1,Two year,Mailed check,Fiber optic,No,No
+9396-BDFDO,10,96.67,911.56,Month-to-month,Credit card,Fiber optic,Yes,Yes
+4279-XGNRQ,15,108.22,1711.89,Month-to-month,Mailed check,Fiber optic,Yes,Yes
+8167-FNUWQ,11,55.7,601.22,Month-to-month,Electronic check,DSL,No,Yes
+6867-WQYDJ,26,92.03,2548.01,Month-to-month,Electronic check,Fiber optic,No,Yes
+2009-CMFKL,22,45.73,972.88,Month-to-month,Electronic check,DSL,No,No
+6588-YWJIU,31,20.07,619.38,One year,Bank transfer,No,No internet service,No
+2112-OKEQI,5,102.62,539.11,Month-to-month,Bank transfer,Fiber optic,No,Yes
+2670-QEREL,56,85.41,4721.12,Two year,Electronic check,Fiber optic,No,No
+8271-FTSXE,7,70.51,498.94,Month-to-month,Credit card,Fiber optic,No,No
+7436-YTEVC,6,49.03,307.04,Month-to-month,Electronic check,DSL,No,Yes
+6299-MNNAN,66,86.7,5594.93,Two year,Mailed check,Fiber optic,No,No
+9430-LHZCM,32,106.37,3232.05,One year,Credit card,Fiber optic,Yes,No
+5613-MXKZB,6,84.63,478.15,Month-to-month,Electronic check,Fiber optic,No,Yes
+7605-PGFSQ,46,101.04,4756.31,One year,Electronic check,Fiber optic,No,No
+6500-BPZAM,39,26.22,1038.48,Month-to-month,Mailed check,No,No internet service,No
+5449-XHMSB,12,90.17,1127.99,Month-to-month,Electronic check,Fiber optic,Yes,Yes
+8209-VSQTU,2,103.42,204.57,Month-to-month,Electronic check,Fiber optic,No,Yes
+9130-LLQFW,72,80.96,5495.52,Month-to-month,Electronic check,Fiber optic,Yes,No
+7934-QHJLR,38,62.46,2150.11,One year,Electronic check,DSL,Yes,No
+8002-RYYSJ,7,52.93,413.01,Month-to-month,Mailed check,DSL,Yes,No
+6391-LQVJN,33,18.97,639.2,One year,Mailed check,No,No internet service,No
+1410-TMLNF,52,19.08,997.59,One year,Credit card,No,No internet service,No
+6381-TJDKF,13,19.44, ,Month-to-month,Credit card,No,No internet service,No
+4365-QCTFX,12,75.07,849.26,Month-to-month,Electronic check,DSL,Yes,Yes
+7591-HOCCY,4,60.31,233.57,Month-to-month,Electronic check,DSL,No,Yes
+8221-EHFKH,72,109.74,8452.26,Two year,Mailed check,Fiber optic,No,Yes
+3952-NEWST,30,23.34,718.64,One year,Mailed check,No,No internet service,No
+2525-SVETJ,37,68.86,2470.0,One year,Mailed check,DSL,Yes,No
+8088-MUDKH,10,49.53,470.99,Month-to-month,Bank transfer,DSL,No,No
+3235-IJDSO,3,60.22,176.93,Month-to-month,Electronic check,DSL,No,No
+8463-SDBKM,10,92.07,909.08,Month-to-month,Mailed check,Fiber optic,Yes,Yes
+3162-UPTCV,2,26.88,58.17,Month-to-month,Mailed check,No,No internet service,No
+2854-LLVHG,23,115.66,2640.15,One year,Credit card,Fiber optic,Yes,No
+4056-JEEGM,42,49.95,1998.08,Month-to-month,Electronic check,DSL,No,No
+4090-KSGXT,12,95.67,1145.35,Month-to-month,Electronic check,Fiber optic,No,No
+2572-IEHJD,4,96.44,389.84,Month-to-month,Credit card,Fiber optic,No,No
+1129-LSHWJ,9,60.88,519.85,Month-to-month,Electronic check,DSL,No,Yes
+9107-GOTBY,35,47.73,1697.42,One year,Bank transfer,DSL,No,Yes
+4284-MQQAW,9,97.12,916.35,Month-to-month,Mailed check,Fiber optic,No,No
+6612-ZMPLX,68,67.97,4647.6,Two year,Bank transfer,DSL,No,No
+8491-XNUJL,45,21.61,941.45,Two year,Mailed check,No,No internet service,No
+7841-CSAPM,72,97.63,6880.66,Two year,Mailed check,Fiber optic,Yes,No
+5218-MMKLO,20,74.0,1381.8,One year,Bank transfer,Fiber optic,No,No
+7871-OQVZC,64,115.52,7353.7,One year,Bank transfer,Fiber optic,Yes,No
+7416-FFUBW,24,73.71,1791.03,One year,Credit card,Fiber optic,No,No
+7934-ZRWDX,14,50.25,678.27,Month-to-month,Bank transfer,DSL,No,No
+2442-IDKTG,11,81.83,969.97,Month-to-month,Credit card,Fiber optic,No,No
+8399-PQYLI,62,74.77,4782.65,One year,Credit card,DSL,Yes,No
+9950-OPHFE,35,99.13,3220.74,Month-to-month,Bank transfer,Fiber optic,No,No
+3012-FTBQY,17,69.3,1094.58,Month-to-month,Electronic check,Fiber optic,No,No
+7889-KBVAR,43,83.39,3444.63,Two year,Bank transfer,Fiber optic,Yes,No
+7038-ETEFV,5,101.26,538.16,Month-to-month,Mailed check,Fiber optic,No,Yes
+9812-GXXUD,18,56.12,1046.16,Month-to-month,Mailed check,DSL,No,Yes
+3694-RZVKG,39,70.13,2912.71,One year,Electronic check,Fiber optic,No,No
+9643-HIZOG,43,72.92,3136.84,Month-to-month,Mailed check,DSL,No,No
+1048-LZLSG,48,19.86,945.29,Two year,Bank transfer,No,No internet service,No
+7980-UPUPJ,3,90.95,259.23,Month-to-month,Electronic check,Fiber optic,No,Yes
+7640-VVFRA,25,20.73,525.5,Two year,Credit card,No,No internet service,No
+6147-OJZWB,56,100.71,5595.51,One year,Mailed check,Fiber optic,No,No
+2879-FXNSV,12,25.49,303.01,Month-to-month,Mailed check,No,No internet service,No
+7908-CDKIT,2,55.92,119.08,Month-to-month,Mailed check,DSL,No,Yes
+2406-JGEEF,13,63.75,824.56,Month-to-month,Mailed check,DSL,No,No
+6079-KLMTW,3,71.27,225.19,Month-to-month,Electronic check,DSL,No,No
+5737-QTRDZ,25,68.44,1602.31,Month-to-month,Mailed check,DSL,No,No
+2483-KQKGY,69,22.23,1698.8,Two year,Mailed check,No,No internet service,No
+1643-GZSCT,8,94.48,744.55,Month-to-month,Mailed check,Fiber optic,Yes,Yes
+9725-CKMDF,38,107.14,4186.49,Two year,Mailed check,Fiber optic,No,No
+2563-EKMGH,42,76.98,3345.19,Month-to-month,Credit card,Fiber optic,Yes,Yes
+2730-UFXOU,72,76.48,,Two year,Credit card,Fiber optic,Yes,No
+6727-GPHDG,22,77.85,1768.81,Month-to-month,Electronic check,Fiber optic,No,No
+3480-DAYNK,11,25.95,295.4,Month-to-month,Electronic check,No,No internet service,Yes
+9369-FKWQK,39,75.59,2863.92,One year,Mailed check,Fiber optic,No,No
+3302-ACEUQ,10,81.27,789.9,Month-to-month,Bank transfer,Fiber optic,No,Yes
+4901-UEFKX,54,62.87,3401.13,Two year,Bank transfer,DSL,No,No
+6528-WGWBF,7,20.16,140.47,Month-to-month,Bank transfer,No,No internet service,No
+5707-BWWOH,14,59.09,873.36,Month-to-month,Credit card,DSL,Yes,No
+1890-QNTPD,10,95.58,982.66,Month-to-month,Electronic check,Fiber optic,Yes,Yes
+2095-UEYCS,66,20.55,1352.48,One year,Bank transfer,No,No internet service,No
+9777-LBWEN,44,79.77,3594.97,Month-to-month,Electronic check,DSL,Yes,No
+9860-TBVET,10,54.9,504.06,Month-to-month,Mailed check,DSL,Yes,No
+6588-HLDZG,40,105.55,4118.09,Month-to-month,Mailed check,Fiber optic,No,No
+3778-NRNNP,8,89.21,721.9,Month-to-month,Bank transfer,Fiber optic,No,No
+8719-KVUYX,14,19.66,287.52,Month-to-month,Electronic check,No,No internet service,No
+8183-GUTHR,37,19.57,729.88,Two year,Mailed check,No,No internet service,No
+3276-NUEIU,22,90.51,2107.37,Month-to-month,Electronic check,Fiber optic,No,Yes
+5084-YASVX,40,21.68,897.31,One year,Credit card,No,No internet service,No
+2410-ZKJJQ,11,85.59,923.1,Month-to-month,Mailed check,Fiber optic,Yes,No
+6933-MBZFC,33,27.13,890.28,Month-to-month,Electronic check,No,No internet service,No
+6376-KQWCH,13,57.9,765.0,Month-to-month,Electronic check,DSL,No,Yes
+5649-UPJPZ,44,115.44,4988.21,Month-to-month,Electronic check,Fiber optic,Yes,No
+5320-WUHGU,14,48.92,726.83,Month-to-month,Credit card,DSL,No,No
+2867-IGPHR,43,49.5,2034.1,Month-to-month,Credit card,DSL,No,No
+9413-VYALF,5,101.13,512.04,Month-to-month,Credit card,Fiber optic,Yes,Yes
+9260-SIOPM,47,52.1,2520.74,Two year,Credit card,DSL,No,No
+5269-BLJVW,3,76.95,227.96,Month-to-month,Electronic check,Fiber optic,No,Yes
+7753-AVKKY,26,73.07,1858.88,Month-to-month,Electronic check,Fiber optic,No,Yes
+8805-BJTOG,19,46.29,876.83,Month-to-month,Mailed check,DSL,No,No
+5722-WFTTX,15,101.39,1570.25,Month-to-month,Mailed check,Fiber optic,No,Yes
+3681-FONKU,34,87.63,2919.85,One year,Electronic check,Fiber optic,Yes,Yes
+8191-GUFKA,20,27.31,522.85,Month-to-month,Bank transfer,No,No internet service,No
+4063-YLSCQ,62,55.49,3598.72,One year,Electronic check,DSL,Yes,No
+4344-TYNCM,9,21.69,198.33,Month-to-month,Electronic check,No,No internet service,No
+2107-LBQIF,13,21.87,295.77,Month-to-month,Electronic check,No,No internet service,No
+1155-XVVBJ,64,90.51,5968.58,Two year,Credit card,Fiber optic,No,No
+9742-PDDGZ,10,106.44,1157.21,Month-to-month,Bank transfer,Fiber optic,No,No
+2526-XRXVI,46,104.9,5040.61,Two year,Bank transfer,Fiber optic,No,No
+8451-EHFDC,26,18.59,469.34,Month-to-month,Bank transfer,No,No internet service,No
+2686-DJBBZ,60,56.28,3440.32,Two year,Credit card,DSL,No,No
+1789-BADNV,9,25.95,228.34,Month-to-month,Electronic check,No,No internet service,No
+7614-PCUAQ,5,18.5,90.82,Month-to-month,Bank transfer,No,No internet service,No
+4683-WHQLN,40,91.95,3470.19,One year,Electronic check,Fiber optic,No,No
+9449-SKLSI,9,80.16,713.18,Month-to-month,Mailed check,Fiber optic,No,Yes
+2510-MBEKU,16,93.25,1524.53,Month-to-month,Electronic check,Fiber optic,Yes,Yes
+8032-GKDTG,54,93.57,5039.44,Two year,Bank transfer,Fiber optic,Yes,No
+8195-VRIYR,24,22.03,505.47,One year,Bank transfer,No,No internet service,No
+6812-WWCWT,72,70.76,4784.35,One year,Electronic check,DSL,No,No
+2858-HTFLR,55,60.09,3584.13,One year,Bank transfer,DSL,No,No
+6854-XCHZO,59,71.11,4250.06,Two year,Bank transfer,DSL,No,No
+3238-HIOHQ,71,25.04,1719.24,Two year,Bank transfer,No,No internet service,No
+5007-PEQYD,10,90.6,922.74,One year,Electronic check,Fiber optic,Yes,Yes
+3946-SQROR,3,22.94,74.85,Month-to-month,Electronic check,No,No internet service,No
+6484-BTLBK,17,85.76,1494.1,Month-to-month,Electronic check,Fiber optic,No,Yes
+4916-CZFIL,22,68.86,1346.03,One year,Credit card,DSL,No,No
+8492-TUGVV,61,20.19,1362.25,Two year,Credit card,No,No internet service,No
+5174-OATYM,15,115.77,1608.1,Month-to-month,Electronic check,Fiber optic,Yes,No
+5864-MCQSY,9,100.46,896.69,Month-to-month,Bank transfer,Fiber optic,Yes,Yes
+9368-MYNQP,13,62.35,773.8,Month-to-month,Mailed check,DSL,No,Yes
+9988-TDBKN,7,59.5,404.17,Month-to-month,Credit card,DSL,No,Yes
+7017-MNXIM,55,60.63,3372.59,Two year,Electronic check,DSL,No,No
+6016-MZZNL,11,97.71,985.77,Month-to-month,Mailed check,Fiber optic,No,Yes
+6300-ELFDC,35,97.17,3388.67,One year,Bank transfer,Fiber optic,No,No
+6283-AQLJU,1,56.42,,One year,Mailed check,DSL,Yes,No
+5848-TSAFO,16,67.47,1043.11,Two year,Electronic check,DSL,Yes,No
+9779-ECYZE,37,54.64,1909.25,Month-to-month,Electronic check,DSL,No,No
+4615-QFIKQ,72,102.89,7366.8,Two year,Bank transfer,Fiber optic,Yes,No
+3772-KHTDF,39,23.43,901.4,One year,Bank transfer,No,No internet service,No
+3249-XYNET,20,76.73,1498.06,One year,Bank transfer,Fiber optic,No,No
+5428-WJZUF,10,66.04,629.01,Month-to-month,Electronic check,DSL,No,No
+7529-HJGRG,5,95.15,485.63,Month-to-month,Credit card,Fiber optic,Yes,Yes
+6749-PTZAZ,72,23.46,1729.34,One year,Mailed check,No,No internet service,No
+1984-NIQSW,21,24.55,493.57,Month-to-month,Credit card,No,No internet service,No
+4617-YIFJN,4,24.38,93.9,Month-to-month,Electronic check,No,No internet service,No
+7013-VFHYL,41,25.24,1040.49,One year,Credit card,No,No internet service,No
+3174-ZLZXX,35,84.39,2839.64,One year,Credit card,Fiber optic,Yes,No
+6236-UYGAI,21,19.49,412.21,Month-to-month,Bank transfer,No,No internet service,No
+6732-OCOEN,16,64.08,,Month-to-month,Bank transfer,DSL,No,No
+6181-QKKRT,33,20.62,678.83,Month-to-month,Electronic check,No,No internet service,No
+8269-ILIND,71,19.53,1319.32,Two year,Credit card,No,No internet service,No
+4870-ENWZL,53,19.68,1059.4,Two year,Bank transfer,No,No internet service,No
+1506-FCTZO,13,88.95,1148.13,Month-to-month,Electronic check,Fiber optic,Yes,Yes
+2591-AZICE,26,27.43,708.9,Month-to-month,Credit card,No,No internet service,No
+3297-RXHRB,9,54.72,501.84,Month-to-month,Electronic check,DSL,Yes,Yes
+1090-BYPUA,16,81.84,1345.63,Month-to-month,Electronic check,Fiber optic,No,Yes
+1200-WCENP,52,115.09,5993.18,Two year,Credit card,Fiber optic,Yes,No
+3059-LRLJB,27,110.42,2974.1,Month-to-month,Electronic check,Fiber optic,No,Yes
+5066-UQXDA,12,78.84,1024.17,Month-to-month,Electronic check,Fiber optic,No,Yes
+5933-EPXIO,13,113.36,1544.45,Month-to-month,Electronic check,Fiber optic,Yes,Yes
+7135-DXFVR,14,48.17,696.87,Month-to-month,Bank transfer,DSL,No,No
+2268-SFPYY,42,72.85,3075.76,Two year,Credit card,DSL,Yes,No
+8841-MOHXM,34,69.56,2269.9,One year,Electronic check,Fiber optic,No,No
+7944-JTFTB,19,92.98,1846.29,One year,Bank transfer,Fiber optic,Yes,No
+1943-JMSJA,30,79.64,2402.99,Month-to-month,Mailed check,Fiber optic,No,Yes
+3928-LOQGP,44,71.12,3057.04,Two year,Bank transfer,DSL,Yes,No
+6684-UNVFS,16,18.64,295.34,Month-to-month,Mailed check,No,No internet service,No
+1412-CWMQP,42,95.49,3855.58,Two year,Credit card,Fiber optic,Yes,No
+7253-GEBWF,37,70.9,2734.25,Two year,Bank transfer,DSL,Yes,No
+6176-LEKCE,5,45.4,233.2,Month-to-month,Electronic check,DSL,No,No
+2257-VOYLF,46,114.09,5286.27,Two year,Bank transfer,Fiber optic,Yes,No
+6477-YNAHY,21,84.53,1772.09,Month-to-month,Electronic check,Fiber optic,No,No
+5665-YNAWT,51,48.96,2428.98,One year,Bank transfer,DSL,No,No
+7437-ZFXGZ,5,50.76,232.18,Month-to-month,Electronic check,DSL,No,Yes
+2722-OUCBW,15,54.17,766.63,Month-to-month,Electronic check,DSL,No,No
+1543-PYPMK,24,49.95,1163.19,Month-to-month,Credit card,DSL,No,No
+6743-ONDRT,25,59.32,1430.03,Month-to-month,Electronic check,DSL,No,No
+7379-BSSEW,2,24.2,48.96,Month-to-month,Mailed check,No,No internet service,Yes
+5714-MSNOI,12,87.64,1085.82,Month-to-month,Bank transfer,Fiber optic,No,Yes
+9350-ZDTAJ,35,87.36,3041.89,One year,Electronic check,Fiber optic,No,No
+9729-EJFSM,4,109.11,461.04,Month-to-month,Electronic check,Fiber optic,Yes,Yes
+6338-YNTCF,3,81.94,238.12,Month-to-month,Electronic check,Fiber optic,No,No
+9521-WRJFW,69,68.68,4713.23,Two year,Bank transfer,DSL,Yes,No
+8067-GPQMY,55,76.79,4214.84,Two year,Bank transfer,DSL,Yes,No
+2116-GCSQZ,5,50.65,264.31,Month-to-month,Mailed check,DSL,No,Yes
+5880-DLCRR,12,95.66,1152.78,Month-to-month,Electronic check,Fiber optic,No,Yes
+8718-IIBKM,43,109.76,4744.9,One year,Electronic check,Fiber optic,No,No
+7790-TDHNI,18,91.78,1542.69,One year,Electronic check,Fiber optic,No,No
+1229-VTNIV,27,117.51,3058.56,Month-to-month,Electronic check,Fiber optic,Yes,No
+1317-LUYGQ,42,21.29,933.38,One year,Mailed check,No,No internet service,No
+2707-DJXRM,41,60.93,2290.75,Month-to-month,Credit card,DSL,No,Yes
+3545-DHDER,7,82.37,607.56,Month-to-month,Electronic check,Fiber optic,No,Yes
+2194-BOHLD,37,69.16,2610.06,One year,Bank transfer,Fiber optic,No,No
+2889-LRKON,38,118.38,4363.93,One year,Bank transfer,Fiber optic,Yes,No
+3419-HLARP,45,85.82,3733.37,Two year,Credit card,Fiber optic,Yes,No
+3755-JIQTC,1,110.84, ,Month-to-month,Mailed check,Fiber optic,No,Yes
+4719-ALGIL,19,63.59,1276.42,Month-to-month,Electronic check,DSL,No,No
+3913-KTVAJ,35,107.87,3757.41,Month-to-month,Mailed check,Fiber optic,No,No
+8621-NFPDA,26,27.2,711.01,Month-to-month,Electronic check,No,No internet service,No
+6691-NTIWK,26,99.92,2530.77,Month-to-month,Bank transfer,Fiber optic,Yes,Yes
+7642-CCUVY,52,27.5,1437.71,Month-to-month,Electronic check,No,No internet service,No
+3921-AZPGT,25,102.0,2481.26,Month-to-month,Bank transfer,Fiber optic,No,No
+9135-HUUNQ,39,98.02,3810.77,One year,Bank transfer,Fiber optic,Yes,No
+3425-YZZTB,11,97.16,1146.15,Month-to-month,Mailed check,Fiber optic,No,Yes
+4298-LYOND,7,77.35,539.38,Month-to-month,Electronic check,Fiber optic,No,Yes
+8143-ICZEA,4,18.6,71.28,One year,Bank transfer,No,No internet service,No
+1700-LCVNI,49,57.7,2672.77,Month-to-month,Bank transfer,DSL,Yes,No
+1028-MDZHM,61,94.2,5775.42,Two year,Bank transfer,Fiber optic,Yes,No
+1167-DFBSY,41,85.31,3391.25,Month-to-month,Electronic check,Fiber optic,Yes,No
+9868-GUNBC,41,23.13,957.68,Month-to-month,Electronic check,No,No internet service,No
+5930-LAYSN,72,103.79,6988.79,Two year,Mailed check,Fiber optic,Yes,No
+9882-ZZGWN,56,24.4,1404.13,One year,Credit card,No,No internet service,No
+7534-WELDH,43,26.54,1092.82,One year,Mailed check,No,No internet service,No
+4721-WWKIN,61,110.55,6756.04,One year,Bank transfer,Fiber optic,No,Yes
+9206-ZFESH,4,26.52,104.64,Month-to-month,Bank transfer,No,No internet service,No
+2797-AKKOF,61,24.08,1569.84,One year,Bank transfer,No,No internet service,No
+7429-RMENR,31,50.17,1565.94,Two year,Credit card,DSL,No,No
+4354-GNJKJ,63,109.57,7440.09,Two year,Bank transfer,Fiber optic,No,No
+3731-SLMQJ,22,49.25,1107.8,Month-to-month,Mailed check,DSL,No,No
+1909-WBOGF,9,82.01,780.17,Month-to-month,Electronic check,Fiber optic,Yes,Yes
+1377-XLITB,21,53.53,1114.74,One year,Credit card,DSL,No,Yes
+6080-MODYG,5,93.67,474.82,Month-to-month,Credit card,Fiber optic,No,Yes
+7106-TIDHU,5,104.8,549.54,Month-to-month,Mailed check,Fiber optic,Yes,Yes
+9158-YFPDS,8,69.57,576.71,Month-to-month,Credit card,Fiber optic,No,No
+4742-SRZMI,9,67.34,618.93,Month-to-month,Credit card,DSL,No,No
+5740-ECNVN,11,83.03,901.35,Month-to-month,Mailed check,Fiber optic,Yes,No
+8037-ELPJA,25,81.75,2030.77,Month-to-month,Bank transfer,Fiber optic,No,Yes
+1661-YPGGB,11,82.85,952.82,Month-to-month,Mailed check,Fiber optic,No,Yes
+9502-CTGIH,15,53.97,853.13,Month-to-month,Electronic check,DSL,No,Yes
+8420-AJHHF,37,66.81,2413.35,Two year,Electronic check,DSL,No,No
+9212-JKKZI,6,77.26,449.77,Month-to-month,Electronic check,Fiber optic,Yes,Yes
+4075-IICPA,12,20.27,234.44,Month-to-month,Bank transfer,No,No internet service,No
+3033-FHTPZ,25,50.67,1308.79,Month-to-month,Electronic check,DSL,Yes,No
+4160-YBNUN,3,102.47,295.98,Month-to-month,Bank transfer,Fiber optic,No,No
+9399-IAUBT,53,73.51,4023.45,Two year,Bank transfer,DSL,No,No
+7600-VMXEL,37,103.86,3926.7,Two year,Credit card,Fiber optic,Yes,No
+2096-TSUTI,8,61.7,482.84,Month-to-month,Electronic check,DSL,No,Yes
+1612-YMCYZ,10,108.05,1148.09,Month-to-month,Mailed check,Fiber optic,No,Yes
+5009-UACHR,8,79.96,602.26,Month-to-month,Electronic check,Fiber optic,No,Yes
+2200-ARUTU,21,45.99,1029.9,Month-to-month,Electronic check,DSL,No,No
+8225-PNWJC,16,90.93,1473.44,Month-to-month,Electronic check,Fiber optic,No,Yes
+7767-HZKWB,36,80.19,2647.41,Month-to-month,Electronic check,Fiber optic,No,No
+6933-LMGZK,26,88.4,2444.75,Month-to-month,Electronic check,Fiber optic,No,Yes
+8654-LBWEH,62,22.61,1456.33,One year,Bank transfer,No,No internet service,No
+8749-XXLTI,37,82.71,3007.85,Month-to-month,Electronic check,Fiber optic,No,No
+7663-NBKMG,11,22.88,241.97,Month-to-month,Electronic check,No,No internet service,No
+4370-NBDTJ,12,85.35,959.92,Month-to-month,Credit card,Fiber optic,No,No
+6475-OOKMV,15,47.39, ,Month-to-month,Mailed check,DSL,No,No
+9685-GRZAU,9,76.0,658.74,Month-to-month,Credit card,DSL,Yes,No
+5471-ZPVED,23,105.65,2307.13,Month-to-month,Mailed check,Fiber optic,Yes,Yes
+9339-NOEFV,33,45.24,1508.92,Month-to-month,Electronic check,DSL,No,No
+3729-PIGEY,16,19.54,292.16,Month-to-month,Credit card,No,No internet service,No
+9460-CJOJS,28,73.15,1967.78,Two year,Credit card,Fiber optic,No,No
+3342-BIPEV,72,71.65,5364.11,Two year,Bank transfer,Fiber optic,No,No
+1110-BNNHG,10,71.54,728.68,Month-to-month,Mailed check,Fiber optic,No,Yes
+1628-RJDKY,23,82.26,1862.74,Month-to-month,Electronic check,Fiber optic,Yes,No
+3351-XGEGI,44,111.96,4929.85,One year,Bank transfer,Fiber optic,Yes,No
+2085-PISML,54,68.85,3652.1,One year,Credit card,DSL,No,No
+5238-ESCSZ,22,67.49,1481.1,Month-to-month,Mailed check,DSL,No,No
+7875-LIWGM,22,62.44,1331.82,Month-to-month,Electronic check,DSL,No,No
+7937-XXCXC,29,71.7,2031.04,Month-to-month,Electronic check,DSL,Yes,No
+6260-YRYII,72,107.25,7533.37,One year,Electronic check,Fiber optic,Yes,No
+3935-JRLTK,8,70.68,549.02,Month-to-month,Electronic check,DSL,No,Yes
+3769-EOXWG,15,71.97,1124.63,Month-to-month,Electronic check,DSL,Yes,Yes
+5298-SPBPB,8,25.13,207.23,Month-to-month,Credit card,No,No internet service,No
+2048-QCIPR,12,25.74,297.36,Month-to-month,Electronic check,No,No internet service,No
+5011-CUYXT,21,99.42,1988.07,Month-to-month,Electronic check,Fiber optic,Yes,No
+4619-WMDWI,7,78.16,543.68,One year,Mailed check,Fiber optic,No,No
+9448-JWNMH,13,72.64,1025.73,Month-to-month,Mailed check,Fiber optic,No,Yes
+8521-BMJOG,17,56.57,922.16,Month-to-month,Mailed check,DSL,No,Yes
+6981-KEFSG,10,72.94,724.7,Month-to-month,Mailed check,Fiber optic,No,No
+3765-QIKGI,71,49.08,3497.05,Two year,Credit card,DSL,No,No
+7235-NZUAJ,1,76.53,,Month-to-month,Credit card,Fiber optic,Yes,Yes
+3608-PGZHN,11,21.2,228.93,Month-to-month,Bank transfer,No,No internet service,Yes
+2106-XXUJB,19,110.71,2200.68,Month-to-month,Bank transfer,Fiber optic,No,Yes
+7398-LZSOZ,69,21.91,1539.27,Two year,Bank transfer,No,No internet service,No
+8204-LACLO,37,79.36,3035.66,One year,Bank transfer,Fiber optic,No,No
+1271-DSTAN,67,92.85,,Two year,Bank transfer,Fiber optic,Yes,No
+1728-SVWPQ,53,81.96,4499.21,One year,Credit card,Fiber optic,No,No
+9339-PLTPV,13,97.98,1354.46,Month-to-month,Electronic check,Fiber optic,No,Yes
+5722-WBACO,8,102.78,866.02,Month-to-month,Electronic check,Fiber optic,Yes,Yes
+7380-FEWTQ,14,44.82,685.83,Month-to-month,Electronic check,DSL,No,No
+5395-KAEXI,14,90.99,1335.89,One year,Bank transfer,Fiber optic,No,No
+7340-SIFRC,52,51.09,2585.54,One year,Bank transfer,DSL,Yes,No
+5453-XSTCF,9,98.13,913.1,Month-to-month,Electronic check,Fiber optic,No,Yes
+3475-HFZES,72,72.07,5336.5,Two year,Bank transfer,DSL,No,No
+6280-PFHPH,4,114.52,493.27,Month-to-month,Electronic check,Fiber optic,Yes,No
+7247-BBSQB,12,50.17,578.75,Month-to-month,Bank transfer,DSL,No,No
+9091-AYSZY,36,66.28,2439.33,Month-to-month,Electronic check,DSL,No,No
+3818-TFMGM,63,103.1,6318.35,Two year,Electronic check,Fiber optic,No,No
+8851-LCIUN,69,75.93,5346.58,Two year,Bank transfer,DSL,Yes,No
+6041-LHPQX,12,20.84,247.93,Month-to-month,Mailed check,No,No internet service,No
+6560-ZVCKK,61,88.39,5495.2,Two year,Credit card,Fiber optic,No,No
+1027-ETJDH,60,78.52,4445.42,Two year,Bank transfer,Fiber optic,No,No
+3472-ECTVM,63,50.73,3297.4,Two year,Credit card,DSL,Yes,No
+6539-XVAYB,63,24.43,1551.78,Two year,Mailed check,No,No internet service,No
+1239-KTCHG,5,94.05,473.11,Month-to-month,Electronic check,Fiber optic,Yes,Yes
+4576-ZIFDF,57,79.67,4895.44,One year,Credit card,Fiber optic,No,No
+2198-OKMVP,42,75.41,3118.76,One year,Electronic check,DSL,Yes,No
+2396-JIVHD,17,90.31,1556.29,One year,Credit card,Fiber optic,No,No
+7624-LCRFW,13,27.45,358.28,Month-to-month,Electronic check,No,No internet service,No
+8492-JOOQB,22,103.11,2286.39,One year,Bank transfer,Fiber optic,No,No
+3923-ESBNS,51,76.08,4224.91,Two year,Mailed check,DSL,Yes,No
+9535-HASAB,3,67.2,202.11,Month-to-month,Mailed check,DSL,No,No
+9914-WSVBC,58,53.18,3014.45,Two year,Credit card,DSL,Yes,No
+3707-AXBOW,2,71.8,154.35,Month-to-month,Electronic check,Fiber optic,No,Yes
+7614-GMOTL,14,26.74,369.75,Month-to-month,Electronic check,No,No internet service,Yes
+3565-UXMAN,10,19.74,184.73,Month-to-month,Electronic check,No,No internet service,No
+9003-ZKDOV,45,22.02,961.54,Two year,Mailed check,No,No internet service,No
+9505-BHMCX,31,68.3,2011.72,One year,Mailed check,DSL,Yes,No
+2009-RXRTG,15,20.41,284.11,Month-to-month,Credit card,No,No internet service,No
+8447-KBJJN,37,50.76,1850.85,One year,Electronic check,DSL,No,No
+3383-MLISH,10,63.99,638.1,Month-to-month,Electronic check,DSL,Yes,No
+7892-GWJBD,72,84.52,6372.8,Month-to-month,Electronic check,Fiber optic,No,No
+8256-WFPOD,48,64.3,3164.1,Two year,Mailed check,DSL,No,No
+5067-SZWCG,72,19.18,1413.21,One year,Mailed check,No,No internet service,No
+4930-DOACB,46,22.9,1015.76,One year,Bank transfer,No,No internet service,No
+3659-TEZHB,19,82.99,1632.62,One year,Bank transfer,Fiber optic,Yes,No
+4019-TCBWP,66,23.96,1669.36,Two year,Credit card,No,No internet service,No
+4089-TVJOA,6,80.5,490.62,Month-to-month,Electronic check,Fiber optic,Yes,No
+3755-PFZZG,12,49.93,609.29,Month-to-month,Mailed check,DSL,No,No
+4567-ENDKO,45,25.74,1099.7,Month-to-month,Credit card,No,No internet service,No
+6506-PFURT,54,79.11,4452.12,One year,Credit card,Fiber optic,No,No
+5210-XKUFG,46,25.13,1238.32,One year,Credit card,No,No internet service,No
+5740-OTHWI,33,58.19,1945.08,One year,Mailed check,DSL,Yes,No
+5807-YORXZ,23,51.05,1146.24,Month-to-month,Credit card,DSL,No,No
+5494-KFNXM,16,81.86,1301.27,Month-to-month,Bank transfer,Fiber optic,No,No
+4136-CKGZN,52,113.38,5796.61,One year,Credit card,Fiber optic,Yes,Yes
+2232-BWYTD,58,22.07,1261.6,Two year,Bank transfer,No,No internet service,No
+1884-FTTVC,18,20.69,382.07,Month-to-month,Credit card,No,No internet service,No
+2378-XYSCB,4,60.1,243.09,Month-to-month,Electronic check,DSL,No,Yes
+1500-RVQGT,17,85.58,1513.28,Month-to-month,Bank transfer,Fiber optic,No,Yes
+1532-VXSWP,19,73.71,1421.27,Month-to-month,Bank transfer,DSL,Yes,Yes
+5215-IXSEY,26,73.71,1850.22,Month-to-month,Bank transfer,DSL,No,No
+1532-PERKL,17,91.64,1526.68,Month-to-month,Bank transfer,Fiber optic,No,Yes
+7043-TJZME,66,88.43,5704.98,One year,Electronic check,Fiber optic,No,No
+1057-FROIM,13,83.75,1080.63,Month-to-month,Electronic check,Fiber optic,No,Yes
+8543-OBBMK,11,110.85,1306.89,Month-to-month,Electronic check,Fiber optic,No,Yes
+8654-PTPIR,44,89.78,4259.22,Month-to-month,Bank transfer,Fiber optic,No,No
+6592-SEQHU,61,20.1,1267.13,Two year,Credit card,No,No internet service,No
+8186-QYNAP,13,73.08,954.55,Month-to-month,Bank transfer,DSL,No,Yes
+7999-CCHVN,15,110.32,1564.67,Month-to-month,Bank transfer,Fiber optic,No,No
+9787-WORIC,19,87.74,1681.73,Month-to-month,Mailed check,Fiber optic,No,No
+4588-PEFAT,43,83.97,3496.61,One year,Electronic check,Fiber optic,No,No
+9094-VJPYP,58,24.62,1521.09,Two year,Bank transfer,No,No internet service,No
+3662-ISLVW,23,68.87,1482.25,Month-to-month,Credit card,DSL,No,Yes
+1322-SJNGJ,25,90.44,2295.77,Month-to-month,Mailed check,Fiber optic,No,Yes
+3973-BUDJF,8,21.48,165.83,Month-to-month,Credit card,No,No internet service,No
+2445-JXYJN,23,88.46,2033.81,One year,Credit card,Fiber optic,Yes,No
+9871-GYCFI,69,83.04,5882.42,Two year,Bank transfer,Fiber optic,No,No
+1333-VWJVU,6,19.56,122.16,Month-to-month,Bank transfer,No,No internet service,Yes
+8212-UOCYP,36,67.36,2419.07,Month-to-month,Mailed check,DSL,No,Yes
+9111-YEKFB,37,73.51,2802.69,One year,Bank transfer,Fiber optic,No,No
+9697-YYWQN,24,22.08,515.88,One year,Mailed check,No,No internet service,No
+9923-OQFTV,27,69.05,1882.66,Month-to-month,Electronic check,DSL,No,Yes
+7106-MFAQR,26,86.38,2335.91,Month-to-month,Electronic check,Fiber optic,No,No
+7953-YMVSH,15,81.67, ,Month-to-month,Mailed check,Fiber optic,No,Yes
+8606-BPYRY,45,27.03,1190.6,Two year,Mailed check,No,No internet service,No
+1505-NUQWM,59,19.64,1145.83,One year,Mailed check,No,No internet service,No
+7143-KWDGC,51,26.46,1404.28,One year,Bank transfer,No,No internet service,No
+7318-GIVJD,46,45.86,2017.43,Two year,Bank transfer,DSL,No,No
+1188-FXOZF,15,86.78,1252.53,Month-to-month,Credit card,Fiber optic,No,No
+4163-EKOVJ,5,24.19,123.86,Month-to-month,Electronic check,No,No internet service,No
+7943-QHXLD,10,91.41,898.04,Month-to-month,Electronic check,Fiber optic,Yes,Yes
+9664-XBXYV,36,91.99,3119.16,Two year,Credit card,Fiber optic,No,No
+3294-QNQQQ,16,56.12,946.44,One year,Credit card,DSL,Yes,No
+5626-RNAAY,10,23.62,225.81,Month-to-month,Mailed check,No,No internet service,No
+9183-PEUDJ,16,48.04,762.51,Month-to-month,Bank transfer,DSL,No,No
+3968-AUNIN,39,67.88,2581.72,One year,Electronic check,DSL,No,No
+1000-LNIVG,48,23.75,1126.43,One year,Credit card,No,No internet service,No
+2240-NXJBZ,37,22.84,815.18,One year,Electronic check,No,No internet service,No
+4998-EQIYH,7,18.99,136.73,Month-to-month,Mailed check,No,No internet service,No
+5951-OGMCQ,39,96.99,3799.38,Two year,Mailed check,Fiber optic,Yes,Yes
+7824-YIHOS,48,60.91,3038.72,One year,Credit card,DSL,No,No
+9932-AGGGM,25,80.42,1961.51,One year,Mailed check,Fiber optic,No,No
+8856-AVQPR,53,70.33,4045.52,One year,Mailed check,DSL,Yes,No
+2038-TGNRP,51,19.19,904.13,Two year,Electronic check,No,No internet service,No
+3908-KMBSC,69,84.47,5458.88,Two year,Credit card,Fiber optic,Yes,No
+5127-RCZJA,23,107.21,2638.74,One year,Mailed check,Fiber optic,Yes,No
+6927-OQTMV,8,48.42,394.7,Month-to-month,Mailed check,DSL,No,No
+4331-OEQGS,35,79.56,2822.62,Month-to-month,Electronic check,Fiber optic,No,Yes
+8209-WYDDY,56,24.36,1387.69,Two year,Credit card,No,No internet service,No
+4427-AHVJB,67,100.34,6876.38,One year,Mailed check,Fiber optic,No,No
+7498-FJAPL,11,45.54,506.95,Month-to-month,Credit card,DSL,No,Yes
+8803-IFEFL,6,47.8,275.72,Month-to-month,Electronic check,DSL,No,Yes
+1784-KWTQX,25,94.68,2444.47,Two year,Electronic check,Fiber optic,Yes,No
+8021-QWDVH,41,67.78,2852.42,Two year,Mailed check,DSL,Yes,No
+7597-XMCJK,62,22.58,1479.95,Two year,Electronic check,No,No internet service,No
+9430-YOYLK,4,96.82,414.61,Month-to-month,Mailed check,Fiber optic,No,Yes
+8528-RNLST,67,66.68,4526.62,Two year,Mailed check,DSL,No,No
+5415-ACDMP,49,27.05,1260.37,Two year,Credit card,No,No internet service,No
+8233-GURBJ,6,84.04,539.99,Month-to-month,Mailed check,Fiber optic,No,Yes
+3723-XXVNM,6,48.89,281.39,Month-to-month,Electronic check,DSL,No,Yes
+3803-UCHDM,57,86.86,5017.95,Two year,Bank transfer,Fiber optic,Yes,No
+3697-FJWOV,11,54.44,592.69,Month-to-month,Electronic check,DSL,Yes,No
+9225-XJWXY,29,85.95,2449.62,One year,Electronic check,Fiber optic,No,No
+4159-FPYXO,60,26.35,1629.33,One year,Mailed check,No,No internet service,No
+2343-KSOII,24,21.62,523.95,One year,Electronic check,No,No internet service,No
+1537-HRGZC,15,81.9,1253.72,Month-to-month,Electronic check,Fiber optic,Yes,Yes
+6298-MVXOQ,56,91.47,4955.19,One year,Credit card,Fiber optic,No,No
+7290-NELGM,10,73.76,732.46,Month-to-month,Mailed check,DSL,No,Yes
+6536-FGVJF,61,83.59,4942.04,Two year,Credit card,Fiber optic,Yes,No
+7418-SVTZO,9,67.34,,Month-to-month,Electronic check,DSL,No,No
+3581-WGHVW,30,104.4,3117.12,One year,Credit card,Fiber optic,No,No
+4054-SXUAR,64,56.04,3851.15,Two year,Bank transfer,DSL,No,No
+2529-WBZEK,53,24.08,1263.0,Month-to-month,Electronic check,No,No internet service,No
+3106-VKTBL,23,22.39,471.19,Month-to-month,Bank transfer,No,No internet service,No
+9199-YFKKO,37,57.87,2260.68,Two year,Electronic check,DSL,Yes,No
+5836-CTFIV,21,87.32,1866.67,Month-to-month,Electronic check,Fiber optic,No,No
+7206-KXKOG,8,46.86,372.92,Month-to-month,Bank transfer,DSL,No,Yes
+2648-MOUKX,12,99.4,1171.94,Month-to-month,Mailed check,Fiber optic,No,Yes
+6466-BTOKM,70,74.88,5043.06,Two year,Bank transfer,DSL,Yes,No
+3716-POLHK,25,53.22,1433.64,One year,Mailed check,DSL,No,No
+5480-MIPFN,10,99.86,1000.67,Month-to-month,Electronic check,Fiber optic,Yes,Yes
+2093-MUVST,56,85.48,4454.14,Two year,Credit card,Fiber optic,Yes,No
+1593-IRUPW,3,74.48,226.37,Month-to-month,Electronic check,Fiber optic,No,Yes
+3457-DCPRH,10,97.54,1022.46,Month-to-month,Electronic check,Fiber optic,No,No
+8052-TJGTR,8,54.02,434.86,Month-to-month,Electronic check,DSL,Yes,No
+2537-GMNEY,50,67.46,3251.36,Month-to-month,Credit card,DSL,No,No
+4497-JBWGZ,12,80.69,929.89,Month-to-month,Bank transfer,Fiber optic,No,No
+5464-WEEUV,27,104.2,2710.17,One year,Bank transfer,Fiber optic,No,No
+5887-AYKYW,18,55.06,1051.4,Month-to-month,Credit card,DSL,No,No
+8663-RRNAK,36,91.36,3279.53,One year,Electronic check,Fiber optic,Yes,Yes
+7574-VOSAM,15,101.27,1417.05,Month-to-month,Credit card,Fiber optic,No,Yes
+5569-XIFJE,8,90.94,738.7,Month-to-month,Electronic check,Fiber optic,No,No
+6025-QUZBG,8,20.31,163.4,Month-to-month,Electronic check,No,No internet service,No
+3706-GVDAW,38,105.57,3939.63,One year,Electronic check,Fiber optic,No,No
+9653-FINNZ,39,90.13,3371.6,One year,Credit card,Fiber optic,Yes,No
+4637-AKONN,10,73.42,702.96,Month-to-month,Credit card,Fiber optic,No,No
+9303-UGJRK,16,56.48,942.96,Month-to-month,Mailed check,DSL,No,Yes
+4855-EGTVU,11,61.22,680.09,Month-to-month,Electronic check,DSL,No,Yes
+3770-DEKNX,72,62.3,4571.48,Two year,Mailed check,DSL,No,No
+9089-ASHFO,15,26.02,394.12,Month-to-month,Electronic check,No,No internet service,Yes
+1305-IOHPL,49,60.24,2990.45,Two year,Mailed check,DSL,No,No
+8194-EBNGS,14,78.62,1080.06,Month-to-month,Electronic check,Fiber optic,No,Yes
+1839-OZCHV,12,80.25,955.07,Month-to-month,Mailed check,Fiber optic,No,No
+5802-EFTWJ,35,73.34,2686.51,One year,Bank transfer,Fiber optic,No,No
+5264-UEFUE,42,25.12,1114.74,Month-to-month,Credit card,No,No internet service,No
+7937-MZAYF,38,73.56,2658.64,Month-to-month,Mailed check,Fiber optic,No,No
+1315-SNVCC,64,68.17,4326.54,Two year,Bank transfer,DSL,Yes,No
+6105-WKUXW,10,94.67,978.48,Month-to-month,Mailed check,Fiber optic,No,Yes
+5578-SNRON,34,102.78,3757.6,Month-to-month,Electronic check,Fiber optic,No,Yes
+4931-QTXPC,72,72.21,5569.7,Month-to-month,Mailed check,Fiber optic,No,No
+6287-IABPY,56,84.23,4566.74,Month-to-month,Bank transfer,Fiber optic,Yes,Yes
+5550-LCRBV,72,114.61,8672.78,Two year,Mailed check,Fiber optic,Yes,No
+8347-ZHEHU,48,61.17,2943.05,Month-to-month,Electronic check,DSL,No,No
+2969-XEBFT,49,22.62,1154.68,Two year,Credit card,No,No internet service,No
+6420-JRQON,24,101.15,2504.15,One year,Bank transfer,Fiber optic,No,No
+1913-GNDMD,40,107.81,4094.37,Two year,Bank transfer,Fiber optic,No,No
+8085-CCQFJ,64,57.89,3786.47,Two year,Credit card,DSL,Yes,No
+3828-FTRGR,53,77.04,4247.38,Two year,Bank transfer,DSL,Yes,No
+7421-OPYLK,40,80.17,3204.21,One year,Electronic check,Fiber optic,Yes,No
+5851-VSBLT,23,111.04,2528.76,Month-to-month,Bank transfer,Fiber optic,No,Yes
+3015-ZVWCP,37,76.09,2638.34,Month-to-month,Credit card,Fiber optic,No,Yes
+5750-QWJNR,47,80.45,3884.54,One year,Electronic check,Fiber optic,No,Yes
+7778-UIZAM,24,52.9,1280.2,Month-to-month,Electronic check,DSL,Yes,No
+6478-BLPPD,38,103.56,3790.12,One year,Bank transfer,Fiber optic,No,No
+3497-GQIOT,1,27.36, ,Month-to-month,Mailed check,No,No internet service,No
+8175-EXEAB,58,88.27,5151.3,Two year,Bank transfer,Fiber optic,Yes,No
+2809-WFSKB,5,89.5,437.5,Month-to-month,Mailed check,Fiber optic,Yes,No
+4997-AMONH,51,21.01,1071.62,Two year,Credit card,No,No internet service,No
+7899-PGLCY,4,54.64,203.26,Month-to-month,Mailed check,DSL,Yes,No
+7777-HRRPB,9,109.36,1037.37,Month-to-month,Electronic check,Fiber optic,Yes,Yes
+8906-YZZYT,49,19.05,934.04,Two year,Electronic check,No,No internet service,No
+1511-MGFVV,72,117.11,8061.13,Two year,Bank transfer,Fiber optic,Yes,No
+5698-TDFWL,39,71.82,2525.4,One year,Credit card,DSL,No,No
+5919-MFVTR,57,19.57,1161.41,Two year,Bank transfer,No,No internet service,No
+4178-QYQMH,10,59.89,612.27,Month-to-month,Electronic check,DSL,No,No
+5705-JPBEU,72,73.79,5357.65,Two year,Credit card,DSL,No,No
+4426-LOLTG,24,69.58,1727.61,Month-to-month,Electronic check,DSL,No,Yes
+7825-FJPXG,23,99.75,2373.25,Month-to-month,Mailed check,Fiber optic,No,Yes
+6286-BBTSJ,6,69.97,423.09,Month-to-month,Electronic check,Fiber optic,No,No
+6606-JHLIV,7,71.94,498.46,Month-to-month,Bank transfer,Fiber optic,No,Yes
+4705-INTHY,11,25.65,277.44,One year,Bank transfer,No,No internet service,No
+5171-RYLFT,19,91.69,1771.44,One year,Credit card,Fiber optic,Yes,No
+1059-LZKRN,11,97.74,1135.22,Month-to-month,Electronic check,Fiber optic,No,Yes
+2932-INCKK,45,25.15,1127.09,Two year,Bank transfer,No,No internet service,No
+8514-DVKQO,15,22.3,354.26,Month-to-month,Electronic check,No,No internet service,No
+3698-YFATQ,33,48.3,1617.69,Month-to-month,Credit card,DSL,No,No
+9014-LAALG,50,55.6,2822.33,One year,Electronic check,DSL,No,No
+9299-DWFDH,17,106.46,1983.93,Month-to-month,Mailed check,Fiber optic,No,Yes
+2297-KINNA,13,21.48,297.7,Month-to-month,Bank transfer,No,No internet service,No
+2123-EFCIO,38,71.69,2907.14,One year,Electronic check,Fiber optic,No,No
+3780-IMOIF,7,72.77,493.14,Month-to-month,Electronic check,DSL,No,No
+4684-AMYKC,4,98.27,427.55,Month-to-month,Electronic check,Fiber optic,No,No
+7363-DFDWZ,3,92.26,275.87,One year,Bank transfer,Fiber optic,No,No
+6126-QQPOZ,23,104.65,2385.05,Month-to-month,Credit card,Fiber optic,No,No
+7598-CKZKF,46,22.2,,Two year,Bank transfer,No,No internet service,No
+8816-QOKDJ,56,27.37,1552.72,Two year,Credit card,No,No internet service,No
+4937-YHDLZ,17,105.88,1721.96,Month-to-month,Electronic check,Fiber optic,No,Yes
+5339-JRQHZ,3,81.06,247.15,Month-to-month,Electronic check,Fiber optic,No,Yes
+6336-BKXKO,2,84.96,162.03,Month-to-month,Credit card,Fiber optic,No,Yes
+6513-SWDNN,1,80.86, ,One year,Credit card,Fiber optic,No,Yes
+2371-RDLIE,18,103.85,1910.54,Month-to-month,Electronic check,Fiber optic,Yes,No
+8400-GGWWA,44,102.99,4944.81,Two year,Credit card,Fiber optic,Yes,No
+3500-SUZOA,9,91.47,789.54,Month-to-month,Credit card,Fiber optic,No,No
+8862-EDRPB,13,117.03,1615.67,One year,Credit card,Fiber optic,Yes,No
+2523-PGRKP,4,58.17,215.9,Month-to-month,Mailed check,DSL,No,No
+5274-JISNP,7,102.7,724.88,Month-to-month,Electronic check,Fiber optic,No,Yes
+6195-FXOSW,4,97.3,379.37,Month-to-month,Electronic check,Fiber optic,No,No
+9322-RUMTI,37,91.28,3316.84,One year,Bank transfer,Fiber optic,No,No
+7406-CXGRA,63,70.81,4368.87,Two year,Bank transfer,Fiber optic,No,No
+2401-ZVFDV,17,63.72,1043.61,Month-to-month,Electronic check,DSL,No,Yes
+9911-ERHTK,3,24.28,69.17,Month-to-month,Electronic check,No,No internet service,No
+2128-IOUAY,11,19.62,212.0,Month-to-month,Electronic check,No,No internet service,No
+6846-WYDCU,32,109.72,3527.34,Month-to-month,Mailed check,Fiber optic,Yes,No
+2690-DMXUN,72,89.08,6712.31,Two year,Bank transfer,Fiber optic,No,No
+2768-IRENA,72,89.44,6515.76,Two year,Bank transfer,Fiber optic,Yes,No
+3925-GRXDU,65,104.43,7104.69,Two year,Electronic check,Fiber optic,No,No
+6903-ZXCTP,5,21.59,101.57,Month-to-month,Credit card,No,No internet service,No
+2017-GYOII,33,62.66,2031.97,Month-to-month,Mailed check,DSL,No,No
+8540-HEOZE,28,62.54,1800.92,One year,Electronic check,DSL,No,No
+3297-MFQGD,35,71.27,2528.69,Month-to-month,Electronic check,Fiber optic,No,Yes
+3351-YYNKV,33,56.69,1806.33,One year,Mailed check,DSL,No,Yes
+2748-RRSFS,22,78.58,1793.35,Month-to-month,Mailed check,Fiber optic,No,Yes
+6507-WEPVH,13,20.3,258.29,Month-to-month,Mailed check,No,No internet service,No
+7694-CSPFB,58,69.65,3914.09,Two year,Bank transfer,DSL,Yes,No
+7709-GMBZO,36,69.49,2550.37,Month-to-month,Bank transfer,Fiber optic,No,Yes
+9384-EFPPU,56,117.17,6563.14,Two year,Electronic check,Fiber optic,Yes,No
+9352-VDIXO,26,22.06,561.56,Month-to-month,Electronic check,No,No internet service,No
+8803-OBMVR,11,81.85,880.29,Month-to-month,Electronic check,Fiber optic,No,No
+2195-FWZTC,42,71.6,2878.52,Month-to-month,Electronic check,DSL,No,No
+6572-VQPMG,8,89.93,708.05,Month-to-month,Electronic check,Fiber optic,No,Yes
+3526-TBCKU,19,95.42,1892.75,Month-to-month,Bank transfer,Fiber optic,No,Yes
+6913-PNCIC,32,105.42,3406.44,Month-to-month,Electronic check,Fiber optic,Yes,No
+7823-TGHIX,41,106.47,4532.65,One year,Bank transfer,Fiber optic,No,No
+5396-TLSNH,61,53.89,3355.15,Two year,Mailed check,DSL,Yes,No
+8886-SUYGC,10,72.51,707.34,Month-to-month,Electronic check,Fiber optic,No,No
+6240-ILGKK,16,118.23,,Month-to-month,Bank transfer,Fiber optic,Yes,Yes
+4155-TPMCO,17,50.27,822.91,Month-to-month,Electronic check,DSL,Yes,Yes
+2575-IKDKG,47,99.45,4548.65,Two year,Bank transfer,Fiber optic,No,No
+8647-WAPQJ,30,24.0,698.44,One year,Mailed check,No,No internet service,No
+5222-UJBJG,36,92.76,3470.4,Month-to-month,Bank transfer,Fiber optic,No,No
+4444-FDZDS,5,67.57,350.97,Month-to-month,Electronic check,DSL,No,Yes
+7458-QXAHE,30,111.68,3646.83,Month-to-month,Credit card,Fiber optic,No,Yes
+6192-QXJGY,16,45.41,704.36,Month-to-month,Credit card,DSL,No,No
+7056-TLLKT,10,95.42,1015.17,Month-to-month,Bank transfer,Fiber optic,No,Yes
+2895-ZELIQ,62,106.32,7011.42,Two year,Mailed check,Fiber optic,Yes,No
+7126-XUGFX,30,59.18,1758.91,Month-to-month,Mailed check,DSL,Yes,No
+5390-CVQAU,12,107.39,1313.09,Month-to-month,Electronic check,Fiber optic,No,Yes
+6466-PWMLQ,12,22.61,284.79,Month-to-month,Credit card,No,No internet service,Yes
+2780-DVFNH,12,48.93,585.78,One year,Bank transfer,DSL,No,Yes
+3074-PULDG,5,26.19,130.24,Month-to-month,Electronic check,No,No internet service,No
+2481-WIJBL,11,116.05,1244.52,Month-to-month,Electronic check,Fiber optic,Yes,No
+9225-KQEDT,9,73.28,597.26,Month-to-month,Bank transfer,Fiber optic,No,No
+1591-LIANZ,54,72.55,3928.74,One year,Credit card,DSL,Yes,No
+1622-VOSCW,1,50.45,,Month-to-month,Mailed check,DSL,No,Yes
+1102-XRIAP,55,44.2,2326.43,Two year,Bank transfer,DSL,No,No
+1786-PUGGF,17,80.21,1386.6,Month-to-month,Bank transfer,Fiber optic,No,No
+3023-CGRHU,2,26.19,49.34,Month-to-month,Bank transfer,No,No internet service,No
+8373-TOIYF,46,19.77,938.74,Two year,Credit card,No,No internet service,No
+5180-LTOUX,45,47.92,2198.11,Two year,Bank transfer,DSL,No,No
+4515-WEXEW,30,66.17,1953.32,Month-to-month,Mailed check,DSL,No,No
+4512-ZDMXB,59,62.19,3659.92,Two year,Credit card,DSL,Yes,No
+3385-CIKQG,16,19.84,302.33,Month-to-month,Electronic check,No,No internet service,No
+2428-EYYFF,13,50.9,681.56,Month-to-month,Electronic check,DSL,No,Yes
+1487-YSTHQ,53,67.84,3622.47,Two year,Electronic check,DSL,No,No
+1538-RPISQ,46,95.8,4452.96,One year,Mailed check,Fiber optic,No,No
+4950-EAYHH,3,101.72,311.29,Month-to-month,Bank transfer,Fiber optic,No,No
+7129-GJSPR,45,46.93,2057.58,One year,Electronic check,DSL,No,No
+1042-LMQDE,20,88.7,1666.21,Month-to-month,Mailed check,Fiber optic,No,No
+7861-RVHZH,9,73.91,690.66,Month-to-month,Electronic check,DSL,Yes,No
+6858-EXIUI,50,57.97,2978.35,Two year,Credit card,DSL,Yes,No
+8117-LBERF,20,49.08,960.58,Month-to-month,Bank transfer,DSL,No,Yes
+3477-OGDQR,65,85.42,5643.16,One year,Bank transfer,Fiber optic,No,No
+7597-YDLGX,35,21.5,790.37,One year,Bank transfer,No,No internet service,No
+5858-CRBHS,30,83.48,2618.47,One year,Electronic check,Fiber optic,Yes,No
+5554-TOVOB,3,110.02,322.61,Month-to-month,Credit card,Fiber optic,No,Yes
+1641-UBJAH,61,64.49,3699.63,Two year,Credit card,DSL,Yes,No
+6356-EMZBB,46,95.15,4146.29,One year,Electronic check,Fiber optic,No,No
+3441-VKQAT,72,19.59,1392.89,One year,Credit card,No,No internet service,No
+1606-SDWHE,19,95.23,1915.2,Month-to-month,Electronic check,Fiber optic,No,Yes
+4030-AEPHJ,12,23.5,273.78,Month-to-month,Mailed check,No,No internet service,No
+8265-DKEMI,10,109.07,1064.68,Month-to-month,Electronic check,Fiber optic,No,Yes
+1416-BWBUX,8,86.73,676.72,Month-to-month,Bank transfer,Fiber optic,No,No
+5192-IUZDZ,45,73.46,3235.39,Month-to-month,Electronic check,DSL,Yes,No
+9493-DBSCP,36,82.08,2953.55,One year,Electronic check,Fiber optic,No,Yes
+1582-RGCBE,65,100.39,6191.24,Two year,Bank transfer,Fiber optic,Yes,No
+5866-BUPHZ,21,26.84,588.09,Month-to-month,Credit card,No,No internet service,Yes
+6926-RESOZ,25,24.13,599.76,Month-to-month,Electronic check,No,No internet service,No
+5301-RIBDW,50,99.58,5472.74,One year,Bank transfer,Fiber optic,No,No
+7643-JSAAN,26,26.38,653.68,Month-to-month,Mailed check,No,No internet service,Yes
+6624-YTGVM,53,26.83,1512.42,Two year,Credit card,No,No internet service,No
+8434-EABZC,43,77.96,,Month-to-month,Electronic check,Fiber optic,No,No
+9454-SDWDD,20,49.88,981.17,Month-to-month,Mailed check,DSL,No,No
+6179-HHFPA,8,66.51,523.67,Month-to-month,Credit card,DSL,Yes,No
+3205-OMSFQ,51,79.87,3923.26,Two year,Mailed check,DSL,Yes,No
+7839-KGOPC,9,58.7,509.07,Month-to-month,Electronic check,DSL,No,Yes
+6086-EOYNT,30,21.48,644.38,One year,Credit card,No,No internet service,No
+3787-XVXTQ,18,60.12,1083.06,Month-to-month,Electronic check,DSL,No,No
+5725-YWKCA,22,78.27,1611.57,Month-to-month,Electronic check,Fiber optic,Yes,Yes
+3101-BFCZC,64,83.12,5807.71,Two year,Mailed check,Fiber optic,Yes,No
+6642-JESZU,9,75.4,671.56,Month-to-month,Bank transfer,Fiber optic,No,Yes
+9777-PRDWT,14,44.84,629.41,Month-to-month,Credit card,DSL,No,No
+3286-JPAVH,13,106.56,1350.58,Month-to-month,Mailed check,Fiber optic,Yes,No
+1674-IVHOV,72,89.5,6375.18,Two year,Bank transfer,Fiber optic,Yes,No
+1303-THSED,14,76.25,1052.22,Month-to-month,Electronic check,Fiber optic,No,No
+8094-VZRMF,30,59.37,1780.89,Month-to-month,Electronic check,DSL,No,No
+3656-QIMEL,32,82.91,2651.57,Two year,Mailed check,Fiber optic,No,No
+3141-CDNJC,56,55.79,3224.82,One year,Electronic check,DSL,No,No
+5628-EADLY,50,89.07,4493.98,Two year,Electronic check,Fiber optic,Yes,No
+3175-HGJSI,50,69.17,3555.93,One year,Bank transfer,Fiber optic,No,No
+6918-XYOSX,25,70.65,1765.56,One year,Electronic check,DSL,Yes,No
+8080-HDCWO,4,19.5,78.72,Month-to-month,Electronic check,No,No internet service,No
+3667-IHUPW,6,56.57,336.14,Month-to-month,Electronic check,DSL,Yes,No
+3715-MDZNO,41,20.21,861.86,One year,Mailed check,No,No internet service,No
+4723-HYMRA,33,21.48,717.99,One year,Electronic check,No,No internet service,No
+3483-UCCVI,55,75.89,4147.56,Two year,Mailed check,Fiber optic,No,No
+3464-OFBAC,20,54.41,1080.02,One year,Mailed check,DSL,No,No
+2426-SHBAM,14,51.3,715.06,Month-to-month,Mailed check,DSL,No,Yes
+8561-IBFME,10,19.05,190.73,Month-to-month,Bank transfer,No,No internet service,No
+9806-TIYID,43,112.93,4845.04,One year,Credit card,Fiber optic,Yes,No
+9444-YIPEQ,3,59.17,173.54,Month-to-month,Bank transfer,DSL,Yes,Yes
+7211-SOSOV,55,79.6,4511.95,Two year,Bank transfer,Fiber optic,Yes,No
+2616-MKNDI,31,59.65,1910.4,One year,Credit card,DSL,No,No
+9587-CQRMA,26,74.3,2069.64,Month-to-month,Mailed check,Fiber optic,No,Yes
+1309-HCCEE,22,102.24,2194.97,One year,Bank transfer,Fiber optic,No,No
+8546-QAQDK,67,45.85,3153.84,One year,Mailed check,DSL,No,No
+1342-CDLMJ,55,22.68,1152.14,Two year,Mailed check,No,No internet service,No
+6581-SSPOM,13,78.31,1051.79,Month-to-month,Electronic check,DSL,Yes,No
+3141-MAZJT,57,75.84,4071.01,One year,Electronic check,Fiber optic,No,No
+9610-MWMDA,9,84.16,727.62,Month-to-month,Bank transfer,Fiber optic,Yes,No
+2220-YMILG,8,23.9,193.74,Month-to-month,Electronic check,No,No internet service,No
+8834-ZCSIB,27,111.13,2925.92,Month-to-month,Mailed check,Fiber optic,No,Yes
+9299-BFAMP,72,21.97,1533.86,Two year,Credit card,No,No internet service,No
+3886-BDYUY,65,96.89,6175.72,Two year,Bank transfer,Fiber optic,No,Yes
+5777-OUQLH,11,19.87,224.95,Month-to-month,Electronic check,No,No internet service,No
+5369-BFTWC,44,63.24,2678.73,One year,Mailed check,DSL,No,No
+1872-CUIIA,6,86.36,517.04,Month-to-month,Electronic check,Fiber optic,Yes,Yes
+9753-LUSDU,44,68.4,2964.02,One year,Credit card,DSL,Yes,No
+5952-PFWYK,2,19.3,39.87,Month-to-month,Bank transfer,No,No internet service,No
+1832-WXNPF,35,23.22,840.26,One year,Credit card,No,No internet service,No
+1607-YMHSA,31,79.21,2275.25,Month-to-month,Mailed check,Fiber optic,No,No
+1719-GLJEJ,34,104.81,3712.51,One year,Bank transfer,Fiber optic,Yes,No
+4005-NOWUH,9,101.15,888.11,Month-to-month,Bank transfer,Fiber optic,No,Yes
+9124-NEITV,39,69.44,2733.76,One year,Electronic check,DSL,No,No
+4367-EECSN,66,118.17,7506.31,One year,Mailed check,Fiber optic,Yes,No
+5060-RVUDP,24,88.75,2161.62,Month-to-month,Electronic check,Fiber optic,No,No
+8942-UIKXA,18,104.34,2069.79,Month-to-month,Mailed check,Fiber optic,Yes,Yes
+5728-DXBAI,67,44.55,3000.03,Two year,Credit card,DSL,No,No
+2801-MHJOO,20,26.65,523.2,One year,Bank transfer,No,No internet service,No
+9414-MORER,7,62.47,433.23,Month-to-month,Mailed check,DSL,No,No
+8757-IEJHP,36,87.12,2952.03,Month-to-month,Credit card,Fiber optic,No,No
+8773-PDIRI,39,57.03,2353.08,Month-to-month,Electronic check,DSL,No,No
+6277-SIQKD,11,66.74,743.33,One year,Electronic check,DSL,No,No
+4349-LAXNA,1,75.0,,One year,Credit card,DSL,Yes,No
+8811-WAEJN,3,110.24,317.28,Month-to-month,Credit card,Fiber optic,Yes,Yes
+7531-LPARX,39,90.96,3549.61,One year,Bank transfer,Fiber optic,No,No
+5735-LHYAH,49,84.96,4318.24,One year,Mailed check,Fiber optic,No,No
+2248-WMXRO,31,116.16,3435.17,One year,Credit card,Fiber optic,Yes,No
+5657-FORZO,5,96.27,502.79,Month-to-month,Bank transfer,Fiber optic,No,Yes
+9449-YNLDG,15,60.31,901.33,Month-to-month,Mailed check,DSL,No,Yes
+8911-DKSGZ,7,67.95,457.95,Month-to-month,Electronic check,DSL,Yes,No
+6845-AGTWY,8,102.58,805.29,Month-to-month,Mailed check,Fiber optic,Yes,Yes
+8660-BSCBR,9,99.66,959.67,Month-to-month,Bank transfer,Fiber optic,No,No
+5303-QWBNV,13,92.79,1139.29,Month-to-month,Credit card,Fiber optic,No,Yes
+4962-NMXBW,29,70.26,1977.89,Month-to-month,Mailed check,DSL,No,Yes
+8347-VKNJG,43,26.24,1171.31,One year,Bank transfer,No,No internet service,No
+8878-NSCUR,36,57.27,2079.57,Month-to-month,Bank transfer,DSL,No,No
+9978-DONNB,30,76.25,2215.1,One year,Bank transfer,Fiber optic,No,No
+5258-HQGLQ,15,61.3,954.99,Month-to-month,Electronic check,DSL,No,Yes
+1576-USBBW,72,95.69,7168.66,One year,Electronic check,Fiber optic,No,No
+3549-WMIHR,4,91.51,370.89,Month-to-month,Electronic check,Fiber optic,No,Yes
+1987-KIEJN,47,113.79,5217.12,Two year,Credit card,Fiber optic,Yes,No
+7098-CWWRY,50,52.79,2591.11,Two year,Electronic check,DSL,Yes,No
+4851-VSOEO,7,81.36,576.01,Month-to-month,Electronic check,Fiber optic,No,Yes
+9112-ZLGTB,47,75.97,3383.22,One year,Credit card,DSL,Yes,No
+2359-OZILI,13,115.89,1586.59,Month-to-month,Bank transfer,Fiber optic,Yes,Yes
+4964-APPIG,28,62.78,1877.39,One year,Electronic check,DSL,Yes,No
+7854-EBBWJ,3,49.78,147.93,Month-to-month,Electronic check,DSL,No,Yes
+1916-WDIAR,22,93.57,2087.86,Month-to-month,Bank transfer,Fiber optic,Yes,No
+7293-TGIYV,7,57.68,422.91,Month-to-month,Electronic check,DSL,No,Yes
+1334-RVOQA,49,59.59,3148.31,Two year,Bank transfer,DSL,No,No
+1270-AEZQU,5,20.97,111.38,Month-to-month,Electronic check,No,No internet service,No
+3660-YFXAA,52,21.31,1031.19,One year,Electronic check,No,No internet service,No
+1710-UGLMU,30,24.4,722.76,Month-to-month,Bank transfer,No,No internet service,No
+4138-AKHTT,35,62.65,2236.67,Month-to-month,Electronic check,DSL,No,No
+1827-UBQKH,24,103.97,2445.95,Month-to-month,Mailed check,Fiber optic,Yes,Yes
+5348-IUZVL,53,85.22,4838.75,Two year,Mailed check,Fiber optic,No,No
+5529-LUOMK,24,60.09,1536.15,Two year,Electronic check,DSL,Yes,No
+4375-ORLUV,11,84.12,895.12,Month-to-month,Electronic check,Fiber optic,No,Yes
+4861-XEYHO,33,72.54,2378.27,One year,Credit card,DSL,No,No
+3552-LISCV,49,22.06,1048.53,Month-to-month,Electronic check,No,No internet service,No
+9134-OOSFT,9,101.56,906.91,Month-to-month,Electronic check,Fiber optic,Yes,Yes
+2968-RHTUF,9,91.48,815.9,Month-to-month,Electronic check,Fiber optic,No,Yes
+6556-MHPZA,42,106.68,4651.58,Month-to-month,Bank transfer,Fiber optic,No,Yes
+9611-WNPJD,7,55.07,371.79,Month-to-month,Electronic check,DSL,No,Yes
+6143-VGSTT,59,87.67,4631.12,One year,Credit card,Fiber optic,No,No
+4060-KKWXK,33,105.24,3250.02,Month-to-month,Mailed check,Fiber optic,No,No
+9729-OKAPQ,37,75.92,2693.5,Two year,Bank transfer,Fiber optic,No,No
+9715-SAOTM,20,94.55,1841.4,One year,Bank transfer,Fiber optic,No,No
+4864-VPRMH,58,62.0,3622.92,Two year,Electronic check,DSL,Yes,No
+5671-YPSDZ,48,111.39,5115.79,One year,Credit card,Fiber optic,No,Yes
+3202-ZLXXT,29,100.02,2760.06,Two year,Credit card,Fiber optic,No,Yes
+9247-PWEBO,11,44.32,469.4,Month-to-month,Electronic check,DSL,No,Yes
+8288-TNNPW,12,26.06,298.76,Month-to-month,Mailed check,No,No internet service,Yes
+8576-CPJUN,24,99.24,2328.93,Month-to-month,Electronic check,Fiber optic,No,Yes
+9922-LRCYD,52,99.62,5056.48,Two year,Bank transfer,Fiber optic,Yes,No
+4405-VZMMB,13,20.63,275.58,Month-to-month,Bank transfer,No,No internet service,No
+9809-AAMAE,25,75.42,1810.87,One year,Credit card,Fiber optic,No,Yes
+6649-SHUPF,62,24.16,1476.49,One year,Mailed check,No,No internet service,No
+7411-PVEGH,5,87.92,430.02,Month-to-month,Bank transfer,Fiber optic,No,Yes
+4072-XTOOX,50,112.55,5809.58,Two year,Credit card,Fiber optic,Yes,No
+5021-FDIQM,14,51.87,721.7,Month-to-month,Electronic check,DSL,No,No
+4796-MZZEC,8,63.13,526.27,Month-to-month,Mailed check,DSL,No,No
+3198-WLWQO,9,86.2,740.04,One year,Bank transfer,Fiber optic,Yes,Yes
+3533-IDNHH,21,69.09,1448.02,Month-to-month,Bank transfer,DSL,Yes,No
+1355-UYMNY,12,45.45,532.84,Month-to-month,Credit card,DSL,No,No
+5603-QLNNS,24,85.84,1959.13,Month-to-month,Electronic check,Fiber optic,No,Yes
+6437-NBXXE,4,76.43,304.89,Month-to-month,Electronic check,Fiber optic,No,No
+3639-ZIVUW,42,68.18,3062.05,One year,Electronic check,DSL,Yes,No
+1144-MOVFH,29,82.62,2314.24,Two year,Mailed check,Fiber optic,No,Yes
+2619-TZDGH,14,25.44,354.34,Month-to-month,Electronic check,No,No internet service,No
+9001-LHIPK,11,73.93,770.54,Month-to-month,Credit card,Fiber optic,No,No
+2263-VKGST,17,23.51,376.34,Month-to-month,Electronic check,No,No internet service,No
+2395-BBTQU,30,94.53,2746.6,Two year,Bank transfer,Fiber optic,No,No
+6637-KPSKX,42,44.66,1841.96,One year,Mailed check,DSL,No,No
+9096-UZKCM,6,77.05,454.8,Month-to-month,Electronic check,Fiber optic,Yes,Yes
+7713-UKHLU,21,21.27,442.63,Month-to-month,Bank transfer,No,No internet service,Yes
+1545-IFUMC,55,101.69,5224.19,Two year,Bank transfer,Fiber optic,Yes,No
+3356-BMZOW,63,27.16,1668.24,Two year,Bank transfer,No,No internet service,No
+7683-WIYGL,3,19.32,59.12,Month-to-month,Credit card,No,No internet service,No
+7131-HGDAN,55,71.09,3697.52,Two year,Bank transfer,DSL,Yes,No
+9880-FLYUA,36,64.78,2298.95,Month-to-month,Electronic check,DSL,No,No
+5505-DGGPF,12,104.29,1266.14,Month-to-month,Mailed check,Fiber optic,Yes,Yes
+3266-FJRKI,38,59.48,,One year,Bank transfer,DSL,No,No
+5658-PAXXP,5,110.57,560.4,Month-to-month,Electronic check,Fiber optic,No,Yes
+6171-SLJJE,5,23.02,108.1,Month-to-month,Credit card,No,No internet service,Yes
+8570-IHZNQ,60,105.05,6527.0,Two year,Bank transfer,Fiber optic,No,No
+3209-HSLDV,59,51.88,3105.71,Two year,Bank transfer,DSL,No,No
+4624-RIOUX,12,110.17,1324.98,Month-to-month,Credit card,Fiber optic,Yes,No
+2866-RXQDE,36,73.9,2780.1,One year,Bank transfer,DSL,No,No
+2825-CTZNP,41,26.69,1079.87,Two year,Bank transfer,No,No internet service,No
+7963-KMPHB,72,53.12,3730.12,One year,Electronic check,DSL,No,No
+6109-VBFGU,53,26.12,1460.36,Two year,Bank transfer,No,No internet service,No
+5541-NQHSA,48,79.6,4102.13,One year,Mailed check,Fiber optic,Yes,No
+2023-VRELB,11,104.64,1119.11,Month-to-month,Electronic check,Fiber optic,Yes,Yes
+7046-THJGK,10,83.71,833.29,Month-to-month,Mailed check,Fiber optic,No,No
+3450-GLWTH,53,69.76,3851.83,Two year,Mailed check,DSL,Yes,No
+9485-FXIOF,50,86.73,4322.94,Two year,Mailed check,Fiber optic,No,No
+7858-IWCNE,35,18.58,665.77,Month-to-month,Mailed check,No,No internet service,Yes
+9000-KRWNB,8,20.58,169.78,Month-to-month,Electronic check,No,No internet service,No
+2986-FXXMX,49,45.27,2168.34,One year,Bank transfer,DSL,No,No
+3214-RKGGK,6,87.37,533.01,Month-to-month,Bank transfer,Fiber optic,No,Yes
+4056-FIDZJ,6,26.06,156.32,Month-to-month,Electronic check,No,No internet service,No
+1966-OWJVP,68,25.14,1626.31,Two year,Electronic check,No,No internet service,No
+7653-HAIYU,54,102.92,5337.67,Two year,Bank transfer,Fiber optic,No,No
+8057-WJIYO,38,74.22,2746.76,Two year,Electronic check,DSL,Yes,No
+3681-HWBBT,19,21.85,430.57,One year,Bank transfer,No,No internet service,No
+1012-EZLSM,28,90.76,2639.0,Month-to-month,Bank transfer,Fiber optic,No,No
+1815-ETCPJ,61,97.36,6117.11,Two year,Bank transfer,Fiber optic,Yes,Yes
+4332-YPPJJ,16,80.37,1308.56,Month-to-month,Electronic check,Fiber optic,Yes,Yes
+7171-BGPQC,21,67.94,1450.3,Month-to-month,Credit card,DSL,Yes,No
+8090-OGTZL,43,24.98,1086.07,Two year,Electronic check,No,No internet service,No
+3551-HPBMA,50,68.33,3472.2,One year,Credit card,DSL,Yes,No
+1347-LTWCG,47,107.58,5152.4,Two year,Credit card,Fiber optic,Yes,No
+4794-OZRNB,5,19.57,92.35,Month-to-month,Electronic check,No,No internet service,Yes
+1727-DRIGR,72,25.35,1767.51,Two year,Mailed check,No,No internet service,No
+8338-LWTSW,40,20.37,781.27,One year,Electronic check,No,No internet service,No
+2654-TYZPT,54,26.39,1488.17,One year,Credit card,No,No internet service,No
+8997-WXVJS,57,57.35,3485.24,Two year,Mailed check,DSL,Yes,No
+4693-UVYPM,45,22.93,942.32,Month-to-month,Credit card,No,No internet service,No
+2489-QONRW,39,22.89,948.59,One year,Bank transfer,No,No internet service,No
+2338-LSVUU,50,87.06,4368.1,One year,Bank transfer,Fiber optic,Yes,No
+8695-ZPGOS,53,91.05,5021.13,Two year,Bank transfer,Fiber optic,Yes,No
+1906-TOYFX,70,49.57,3540.2,Two year,Mailed check,DSL,No,No
+5032-ORPXE,33,100.01,3490.48,One year,Mailed check,Fiber optic,Yes,No
+7568-ZFGMS,59,108.26,6440.93,Month-to-month,Credit card,Fiber optic,No,No
+9630-UULQF,18,82.61,1405.88,Month-to-month,Electronic check,Fiber optic,No,Yes
+5168-EAWUN,71,90.85,6423.08,Two year,Credit card,Fiber optic,No,No
+1130-CCSFG,40,106.06,4329.9,Two year,Credit card,Fiber optic,No,No
+8749-WTIPF,38,57.57,2168.76,Two year,Electronic check,DSL,No,No
+8721-CTNTL,36,25.98,959.89,Month-to-month,Mailed check,No,No internet service,No
+2423-TQMJI,12,57.39,686.87,Month-to-month,Electronic check,DSL,No,Yes
+5330-GHHAY,4,57.21,223.39,One year,Bank transfer,DSL,No,No
+3128-EDZMI,37,48.72,1724.33,One year,Credit card,DSL,No,No
+4635-CIGUB,7,19.62,135.19,Month-to-month,Credit card,No,No internet service,No
+4829-UVNFI,54,24.0,1306.6,One year,Credit card,No,No internet service,No
+3000-RHQRY,23,68.82,1458.8,Month-to-month,Electronic check,DSL,No,Yes
+4333-YKRRV,3,48.06, ,Month-to-month,Mailed check,DSL,No,Yes
+5221-UJMMS,24,108.13,2387.85,Month-to-month,Electronic check,Fiber optic,No,Yes
+6565-CVTCZ,10,60.77,592.7,Month-to-month,Credit card,DSL,Yes,No
+6946-CMVHY,17,87.29,1555.0,Month-to-month,Electronic check,Fiber optic,No,Yes
+4765-FJNRY,52,70.83,3508.41,Two year,Mailed check,DSL,No,No
+2754-YNDYJ,55,107.54,6081.06,One year,Electronic check,Fiber optic,No,Yes
+6585-SAFRI,41,98.07,4479.06,Two year,Mailed check,Fiber optic,Yes,No
+1083-AVDCO,5,80.9,428.02,Month-to-month,Electronic check,Fiber optic,No,Yes
+2070-QOQMU,10,82.89,833.33,Month-to-month,Electronic check,Fiber optic,Yes,Yes
+6802-KAHDA,14,52.15,755.17,Month-to-month,Credit card,DSL,No,No
+3458-FBINE,28,67.42,1784.33,One year,Credit card,DSL,No,No
+3458-ABELR,28,53.74,1410.02,Month-to-month,Electronic check,DSL,No,No
+8095-QQYGU,55,70.84,3900.67,One year,Credit card,DSL,Yes,No
+9431-OVDWO,53,20.26,1090.9,Two year,Bank transfer,No,No internet service,No
+2993-BSLIK,55,64.36,3694.76,Two year,Credit card,DSL,Yes,No
+9919-LCHDR,9,54.56,479.87,Month-to-month,Electronic check,DSL,No,Yes
+8203-VQTKQ,25,59.11,1489.18,Month-to-month,Mailed check,DSL,No,No
+1962-NOAOS,22,93.51,2070.31,Month-to-month,Electronic check,Fiber optic,No,Yes
+4308-OHHDI,26,27.42,709.17,Month-to-month,Electronic check,No,No internet service,No
+8228-YQQPM,52,26.6,1379.19,One year,Bank transfer,No,No internet service,No
+4807-QUKOM,15,98.92,1433.07,Month-to-month,Bank transfer,Fiber optic,No,Yes
+3569-HCLSR,22,19.88,442.25,One year,Credit card,No,No internet service,No
+9871-BTULH,3,115.02,347.75,Month-to-month,Electronic check,Fiber optic,Yes,Yes
+4213-RWQNQ,38,26.53,990.4,Two year,Bank transfer,No,No internet service,No
+1635-PBYXN,38,26.48,1033.04,Two year,Credit card,No,No internet service,No
+4366-TQSNG,24,58.37,1458.47,Month-to-month,Electronic check,DSL,No,Yes
+1659-HNLNH,49,76.34,3842.01,Two year,Electronic check,Fiber optic,No,No
+9440-JWKLP,10,66.63,638.52,Month-to-month,Electronic check,DSL,No,Yes
+3368-FJUDL,64,55.66,3576.44,One year,Mailed check,DSL,No,No
+7049-SLCAM,46,21.6,957.38,Two year,Bank transfer,No,No internet service,No
+8290-AXRAI,38,55.72,2125.54,Two year,Electronic check,DSL,No,No
+2984-YOIHO,66,93.04,5917.73,Two year,Bank transfer,Fiber optic,No,No
+1045-GEQRM,12,21.5,271.18,Month-to-month,Mailed check,No,No internet service,No
+2260-JVFEC,49,105.17,5314.8,Two year,Credit card,Fiber optic,Yes,No
+8350-DPZQK,52,96.85,5268.47,One year,Bank transfer,Fiber optic,No,No
+2861-AEYDA,33,90.88,3125.21,Month-to-month,Electronic check,Fiber optic,No,Yes
+8344-KJSNX,7,18.99,131.49,Month-to-month,Credit card,No,No internet service,No
+5208-SWMHZ,63,72.1,4464.97,Two year,Credit card,DSL,No,No
+3041-BPZCW,18,56.35,1084.97,One year,Bank transfer,DSL,No,No
+8473-YKGND,5,88.33,438.73,Month-to-month,Electronic check,Fiber optic,No,Yes
+8585-RMNSN,63,22.6,1346.65,Two year,Bank transfer,No,No internet service,No
+8558-YYQTI,36,54.95,2057.92,One year,Bank transfer,DSL,No,No
+1343-KWDOF,13,104.51,1366.44,Month-to-month,Bank transfer,Fiber optic,Yes,No
+4863-DTVTS,5,18.63,98.76,Month-to-month,Bank transfer,No,No internet service,No
+3116-NCJNR,29,76.21,2231.57,One year,Credit card,DSL,Yes,No
+1871-VLWNO,41,47.07,1928.33,One year,Credit card,DSL,No,No
+7233-VENAM,48,118.49,6034.71,One year,Bank transfer,Fiber optic,Yes,No
+8321-WHKOK,66,62.84,3892.21,Month-to-month,Credit card,DSL,No,No
+2602-HKNXO,56,45.99,2515.14,One year,Credit card,DSL,No,No
+4484-RULMF,27,93.18,2426.56,One year,Electronic check,Fiber optic,No,No
+8783-WEIHX,34,83.25,2581.97,Two year,Bank transfer,Fiber optic,No,Yes
+1587-FIOGN,11,109.98,1252.03,Month-to-month,Electronic check,Fiber optic,No,No
+7725-VCDCX,40,101.49,3969.08,One year,Mailed check,Fiber optic,No,No
+6868-NUPGN,7,90.8,658.62,Month-to-month,Electronic check,Fiber optic,No,Yes
+7328-APMBG,49,93.98,4676.69,Month-to-month,Mailed check,Fiber optic,Yes,Yes
+5036-IHQKM,15,27.46,421.9,One year,Electronic check,No,No internet service,No
+8184-CJBYE,53,24.51,1275.37,One year,Mailed check,No,No internet service,No
+8378-EIPVE,7,97.6,662.31,Month-to-month,Electronic check,Fiber optic,Yes,Yes
+2918-WIFTC,46,22.08,1019.33,Two year,Bank transfer,No,No internet service,No
+8802-WWHCL,9,21.42,199.87,Month-to-month,Credit card,No,No internet service,No
+4011-YQYTS,23,65.16,1495.66,Month-to-month,Credit card,DSL,No,No
+2006-BBPFZ,13,23.79,300.59,Month-to-month,Electronic check,No,No internet service,Yes
+2193-YRCBK,26,26.13,646.8,Month-to-month,Electronic check,No,No internet service,No
+4050-INDDS,37,60.61,2260.88,One year,Credit card,DSL,No,No
+9912-HYIIC,37,67.47,2441.06,Two year,Electronic check,DSL,Yes,No
+4809-MREEL,48,96.03,4596.21,One year,Credit card,Fiber optic,Yes,No
+1626-DQYOD,15,101.79,1512.27,Month-to-month,Bank transfer,Fiber optic,No,Yes
+9918-NSFPB,37,86.84,3155.96,Month-to-month,Mailed check,Fiber optic,No,No
+6631-FXBQD,46,105.63,4916.08,Month-to-month,Electronic check,Fiber optic,No,No
+7184-MZQJC,44,59.81,2690.01,One year,Electronic check,DSL,Yes,No
+6361-LBPFG,10,64.78,698.72,Month-to-month,Mailed check,DSL,No,No
+1080-JFBLF,13,26.54,355.48,Month-to-month,Electronic check,No,No internet service,No
+2207-MBZMZ,64,67.07,4566.11,Two year,Credit card,DSL,No,No
+8932-ZOLSC,37,83.73,2996.57,One year,Bank transfer,Fiber optic,No,No
+8561-IAGGA,58,65.19,3538.89,Month-to-month,Electronic check,DSL,No,No
+7017-CWLSI,41,77.9,3192.06,Month-to-month,Electronic check,Fiber optic,No,No
+2187-EQSGJ,37,78.0,2985.05,One year,Bank transfer,Fiber optic,Yes,No
+9505-WKGHN,24,67.74,1671.36,Month-to-month,Electronic check,DSL,No,Yes
+6101-EBMUD,45,110.24,5201.18,Month-to-month,Mailed check,Fiber optic,Yes,No
+4675-EGPHG,61,76.49,4192.48,Two year,Bank transfer,Fiber optic,Yes,No
+9960-EEYOB,11,72.43,836.66,Month-to-month,Bank transfer,DSL,No,No
+4824-OGOQG,45,88.17,4020.89,Month-to-month,Electronic check,Fiber optic,No,Yes
+8311-LZCIS,49,107.93,4961.95,Month-to-month,Electronic check,Fiber optic,No,No
+9054-FZFKI,26,109.39,2926.45,Month-to-month,Bank transfer,Fiber optic,Yes,No
+4818-XTUGY,5,114.23,575.02,Month-to-month,Bank transfer,Fiber optic,Yes,Yes
+4919-QSRPM,15,104.84,1596.58,Month-to-month,Bank transfer,Fiber optic,No,Yes
+6828-XKNEJ,45,79.22,3707.37,One year,Bank transfer,DSL,Yes,No
+7948-QFOVD,16,68.87,1120.89,Month-to-month,Credit card,DSL,Yes,Yes
+1557-KRIVW,55,78.77,4077.12,Two year,Mailed check,Fiber optic,No,No
+5792-JBVXL,54,92.25,4953.0,Two year,Bank transfer,Fiber optic,Yes,No
+5648-TSDRY,10,25.27,236.35,Month-to-month,Bank transfer,No,No internet service,Yes
+7756-MNGRG,8,48.71,399.8,Month-to-month,Electronic check,DSL,No,No
+4076-GIJCS,60,108.98,6904.44,Two year,Credit card,Fiber optic,No,No
+4968-YEREO,37,77.83,2736.71,Two year,Bank transfer,Fiber optic,No,No
+5417-LRVIW,48,70.28,3282.83,Two year,Mailed check,DSL,No,No
+2663-HIYDK,9,96.3,836.11,Month-to-month,Electronic check,Fiber optic,Yes,No
+4819-UMZTS,4,105.15,412.96,Month-to-month,Credit card,Fiber optic,No,Yes
+7776-ELPFD,18,72.75,1331.1,Month-to-month,Bank transfer,DSL,No,Yes
+2221-URHTS,72,93.65,6623.3,Two year,Mailed check,Fiber optic,Yes,No
+8348-XWEUK,58,64.9,3862.45,One year,Electronic check,DSL,No,No
+4628-QPKZE,10,20.54,214.15,Month-to-month,Electronic check,No,No internet service,No
+1872-AVKLQ,12,68.02,852.21,One year,Electronic check,DSL,No,No
+4918-OBEYL,16,68.6,1048.51,Month-to-month,Bank transfer,DSL,No,No
+2506-JIHHS,37,52.86,2064.25,One year,Electronic check,DSL,No,No
+1960-IMOWY,2,50.72,107.39,Month-to-month,Electronic check,DSL,Yes,Yes
+3676-OAQDB,14,56.94,846.67,One year,Electronic check,DSL,No,No
+7045-EMCTT,42,76.31,3184.79,One year,Bank transfer,Fiber optic,No,No
+6173-VLEDF,21,68.56,1396.46,One year,Bank transfer,DSL,No,No
+2802-IFPDQ,6,57.83,333.32,Month-to-month,Mailed check,DSL,Yes,No
+4006-RNXLH,63,72.31,4354.76,Two year,Bank transfer,DSL,No,No
+6302-RLOMH,57,110.79,6317.98,One year,Credit card,Fiber optic,No,No
+3822-XRCZS,44,71.27,3242.23,Month-to-month,Mailed check,DSL,No,No
+1451-SPXMN,42,94.78,4188.8,Month-to-month,Credit card,Fiber optic,No,No
+3832-IQVXU,51,80.5,4025.76,One year,Bank transfer,Fiber optic,No,No
+6487-NITIG,9,103.71,931.95,Month-to-month,Electronic check,Fiber optic,No,Yes
+8810-PJWZI,24,65.05,1554.69,Month-to-month,Bank transfer,DSL,No,Yes
+5692-MSYOU,29,27.29,771.3,Month-to-month,Mailed check,No,No internet service,No
+6360-XKKKZ,16,85.22,1403.65,Month-to-month,Mailed check,Fiber optic,No,No
+6502-DBNUM,19,45.76,882.06,Month-to-month,Electronic check,DSL,No,No
+6041-UNXQT,43,111.93,4840.29,One year,Mailed check,Fiber optic,No,No
+8033-QBLDN,28,105.05,2983.56,Month-to-month,Credit card,Fiber optic,No,Yes
+2288-NIADN,38,56.64,2205.31,One year,Electronic check,DSL,Yes,Yes
+1709-WTSEU,3,106.7,327.85,Month-to-month,Electronic check,Fiber optic,Yes,Yes
+6712-KANUA,46,69.03,3068.88,Month-to-month,Electronic check,Fiber optic,No,No
+1473-JNMLG,16,60.73,1006.52,Month-to-month,Mailed check,DSL,No,No
+1538-ACRUL,29,21.77,637.78,Two year,Credit card,No,No internet service,No
+1696-KZGMN,49,55.44,2669.33,Two year,Bank transfer,DSL,No,No
+3969-LMMSP,19,51.34,984.6,Month-to-month,Credit card,DSL,No,No
+1480-AKXAB,6,52.25,317.82,Month-to-month,Electronic check,DSL,No,No
+7113-LFFRN,31,95.05,3074.05,Month-to-month,Electronic check,Fiber optic,Yes,No
+6744-HNWIK,28,20.73,556.15,Month-to-month,Electronic check,No,No internet service,No
+2473-QAGSA,63,22.7,1505.89,Two year,Mailed check,No,No internet service,No
+9901-KKNQL,11,23.7,260.94,Month-to-month,Bank transfer,No,No internet service,No
+8958-ZFSHZ,47,99.58,4585.5,Two year,Electronic check,Fiber optic,No,No
+3279-HSUDO,58,104.62,5937.68,One year,Mailed check,Fiber optic,Yes,No
+4111-POZYR,43,79.41,3277.86,Month-to-month,Credit card,Fiber optic,No,Yes
+7114-XESUD,50,51.18,2380.8,Two year,Bank transfer,DSL,Yes,No
+8931-SJMMX,6,25.99,160.17,Month-to-month,Electronic check,No,No internet service,No
+9723-UQCXD,63,106.51,7241.81,Two year,Credit card,Fiber optic,No,No
+2501-BYMGC,19,111.09,1974.14,Month-to-month,Mailed check,Fiber optic,No,No
+4707-SZOPV,61,116.77,6852.18,Two year,Credit card,Fiber optic,Yes,No
+9116-HZNYD,5,24.2,124.64,Month-to-month,Bank transfer,No,No internet service,No
+1876-WREXC,39,70.83,2757.33,Month-to-month,Electronic check,DSL,No,No
+7140-FBUWC,65,94.76,6364.98,Two year,Mailed check,Fiber optic,Yes,No
+1838-PATXT,3,102.86,307.32,Month-to-month,Electronic check,Fiber optic,No,Yes
+3076-ERBNL,61,27.1,1614.71,Month-to-month,Bank transfer,No,No internet service,No
+7701-FTSGJ,55,67.89,3700.22,Two year,Bank transfer,DSL,No,No
+1594-LGCOO,40,56.47,2043.57,Month-to-month,Bank transfer,DSL,No,Yes
+1773-ECRIB,72,91.74,6303.16,Two year,Bank transfer,Fiber optic,Yes,No
+2723-ZGRME,29,21.12,635.71,One year,Mailed check,No,No internet service,No
+3766-ATIMD,25,21.8,570.98,One year,Electronic check,No,No internet service,No
+8417-FOWSP,36,104.28,3965.23,Month-to-month,Electronic check,Fiber optic,No,Yes
+8992-EZOKG,12,65.05,794.37,Month-to-month,Electronic check,DSL,No,Yes
+7704-ZRAMT,69,51.5,3232.82,Two year,Bank transfer,DSL,No,No
+4576-USBOE,24,99.6,2329.68,Month-to-month,Credit card,Fiber optic,No,Yes
+5378-JUWLN,10,55.38,583.14,Month-to-month,Electronic check,DSL,No,Yes
+6634-RQUZV,16,92.98,1584.26,Month-to-month,Mailed check,Fiber optic,No,Yes
+2212-MLNNS,8,21.83,184.16,Month-to-month,Electronic check,No,No internet service,No
+4789-GLWIA,31,91.43,2807.55,One year,Bank transfer,Fiber optic,No,No
+9786-FPUHI,55,100.38,5232.36,Two year,Electronic check,Fiber optic,No,No
+3524-DDELN,72,65.93,4739.24,Two year,Bank transfer,DSL,No,No
+1143-WRBVA,72,72.6,5230.3,Two year,Mailed check,DSL,Yes,No
+6044-MNYYH,13,85.81,1185.39,Month-to-month,Electronic check,Fiber optic,No,Yes
+6216-YSXLH,38,105.19,4033.64,Month-to-month,Mailed check,Fiber optic,Yes,Yes
+5595-VYRSN,2,57.16,114.4,Month-to-month,Electronic check,DSL,Yes,No
+3876-KMVOU,55,64.32,3548.0,One year,Bank transfer,DSL,Yes,No
+1246-TNZMM,13,61.49,812.16,Month-to-month,Electronic check,DSL,No,No
+2147-USWCF,32,105.02,3444.85,One year,Credit card,Fiber optic,Yes,No
+8892-BNKYW,6,108.22,630.5,Month-to-month,Electronic check,Fiber optic,No,Yes
+9070-HPSZA,49,82.11,3853.18,Two year,Bank transfer,Fiber optic,No,No
+9793-JDQUD,63,111.85,7432.86,Two year,Credit card,Fiber optic,Yes,No
+1366-XYEXX,41,59.33,2272.85,Two year,Bank transfer,DSL,Yes,No
+9976-FPZXP,4,92.73,395.22,Month-to-month,Electronic check,Fiber optic,No,Yes
+2774-CGBFB,59,74.84,4078.09,Two year,Bank transfer,DSL,Yes,No
+7860-PNVKK,29,25.01,708.33,Month-to-month,Electronic check,No,No internet service,Yes
+2862-LEPZN,7,69.89,508.25,Month-to-month,Mailed check,DSL,No,No
+3691-RVMGS,3,104.04,312.12,Month-to-month,Electronic check,Fiber optic,No,Yes
+2685-ZIJSA,38,58.29,2098.38,Month-to-month,Bank transfer,DSL,Yes,No
+2825-DKOEI,29,27.44,809.33,One year,Credit card,No,No internet service,No
+7949-YAQAN,7,72.11,506.12,Month-to-month,Electronic check,DSL,No,No
+8915-UGGUV,4,22.37,88.71,Month-to-month,Electronic check,No,No internet service,Yes
+3528-ALQLY,49,51.42,2456.7,One year,Mailed check,DSL,Yes,No
+8322-UAWTK,64,21.23,1356.84,Two year,Bank transfer,No,No internet service,No
+6305-VXOBQ,24,111.45,2612.54,One year,Mailed check,Fiber optic,Yes,No
+7120-BVFXO,50,72.53,3979.65,One year,Bank transfer,DSL,No,No
+3899-BATJV,21,68.95,1434.05,Month-to-month,Mailed check,DSL,No,Yes
+3074-XYCQY,63,92.56,5744.1,Two year,Credit card,Fiber optic,Yes,No
+3907-BWMAV,32,19.01,595.14,Month-to-month,Electronic check,No,No internet service,No
+7109-BGAYA,30,23.16,744.19,Month-to-month,Electronic check,No,No internet service,No
+8162-NPVXD,13,55.29,671.65,Month-to-month,Electronic check,DSL,No,No
+1160-DROCG,36,74.29,2712.89,One year,Bank transfer,Fiber optic,No,No
+5835-SIYZT,21,53.18,1106.09,Month-to-month,Electronic check,DSL,Yes,Yes
+5088-WSNLV,45,48.59,2062.06,One year,Mailed check,DSL,No,No
+6013-EZBSR,12,77.85,903.59,Month-to-month,Electronic check,Fiber optic,No,No
+6275-BMXGR,33,101.41,3388.96,Month-to-month,Bank transfer,Fiber optic,No,No
+8728-YNISM,5,55.45,267.66,Month-to-month,Credit card,DSL,No,No
+6643-TSGTO,22,22.43,498.58,Month-to-month,Electronic check,No,No internet service,No
+9376-RXZZT,8,101.23,865.85,Month-to-month,Electronic check,Fiber optic,Yes,No
+6375-DKMUP,22,110.29,2442.94,One year,Mailed check,Fiber optic,No,Yes
+4952-DSLAH,25,72.69,1711.59,Month-to-month,Electronic check,DSL,Yes,Yes
+8915-DKNCE,32,24.31,751.57,Month-to-month,Credit card,No,No internet service,No
+9462-PFELS,22,100.98,2196.2,One year,Bank transfer,Fiber optic,No,No
+7573-FSXFA,3,99.93,295.57,Month-to-month,Mailed check,Fiber optic,No,Yes
+9630-NUIHF,8,64.71,520.83,Month-to-month,Credit card,DSL,No,No
+2953-MCVNX,11,22.97,255.83,Month-to-month,Mailed check,No,No internet service,No
+5519-HNEVS,21,99.87,2242.45,Month-to-month,Electronic check,Fiber optic,Yes,No
+2324-PNFDT,8,22.65,181.17,Month-to-month,Mailed check,No,No internet service,Yes
+3376-NGQBJ,37,85.98,3034.64,One year,Mailed check,Fiber optic,No,Yes
+5923-LPELT,52,20.94,1139.13,Month-to-month,Electronic check,No,No internet service,No
+4002-EWURU,35,90.77,3337.45,Two year,Credit card,Fiber optic,Yes,No
+8009-TNAPH,20,22.36,451.36,Month-to-month,Electronic check,No,No internet service,No
+7959-MXPOX,38,61.38,2309.45,One year,Bank transfer,DSL,No,No
+5275-JJWTE,40,59.0,2418.77,Two year,Mailed check,DSL,No,No
+5432-JQBST,49,73.64,3577.89,Month-to-month,Electronic check,Fiber optic,No,No
+3039-DQGYU,24,83.62,1841.86,Month-to-month,Mailed check,Fiber optic,No,No
+9595-NYAHA,23,85.18,2003.3,Month-to-month,Bank transfer,Fiber optic,No,Yes
+7098-NHHQE,63,99.4,6485.7,Two year,Bank transfer,Fiber optic,No,No
+5631-PGFJP,48,89.81,4559.37,Two year,Mailed check,Fiber optic,Yes,No
+3289-JOEOD,33,18.57,594.9,Month-to-month,Electronic check,No,No internet service,No
+2282-GHAZI,42,46.53,1971.94,One year,Bank transfer,DSL,No,No
+8241-XUVCJ,4,22.97,92.79,Month-to-month,Mailed check,No,No internet service,No
+7715-OAOUV,15,49.65,747.29,Month-to-month,Bank transfer,DSL,No,No
+4454-GIHJH,14,96.77,1361.0,One year,Bank transfer,Fiber optic,Yes,No
+5114-BHIDW,22,23.67,521.51,Month-to-month,Credit card,No,No internet service,No
+7079-XOCXL,37,72.0,2686.56,Month-to-month,Bank transfer,DSL,No,No
+7159-JMMHO,41,69.67,2941.1,Two year,Bank transfer,DSL,Yes,No
+7603-ADVOZ,15,44.93,706.85,Month-to-month,Mailed check,DSL,No,No
+6442-QXRIN,59,91.87,5256.35,One year,Credit card,Fiber optic,Yes,No
+3120-IRDRP,14,103.12,1433.73,Month-to-month,Credit card,Fiber optic,No,No
+3775-BSVSK,23,51.82,1171.71,Month-to-month,Electronic check,DSL,No,No
+6881-KJIFZ,4,26.82,104.85,Month-to-month,Mailed check,No,No internet service,No
+6995-EWDPE,41,65.87,2526.1,Two year,Bank transfer,DSL,Yes,No
+4251-RZZXG,5,72.98,365.25,Month-to-month,Bank transfer,Fiber optic,No,No
+1841-XYHAQ,22,79.39,1780.07,Month-to-month,Credit card,Fiber optic,No,Yes
+1684-BYMCR,30,71.19,2122.45,One year,Credit card,DSL,No,No
+4322-NXGQV,44,79.74,3507.3,Two year,Mailed check,DSL,Yes,No
+4814-ZLLWQ,72,26.27,1923.1,Two year,Mailed check,No,No internet service,No
+8818-USGKW,53,82.79,4635.54,One year,Credit card,Fiber optic,No,No
+6544-HIUEC,10,67.06,659.34,Month-to-month,Mailed check,DSL,No,No
+7885-HTNZN,19,20.5,371.25,One year,Credit card,No,No internet service,No
+8807-WFZTC,47,92.03,4309.76,Two year,Mailed check,Fiber optic,Yes,Yes
+1054-HAJZM,57,70.92,4347.01,Two year,Credit card,DSL,Yes,No
+1215-MFWCU,61,117.16,6814.89,Two year,Credit card,Fiber optic,Yes,No
